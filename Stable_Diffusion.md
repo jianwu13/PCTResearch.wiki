@@ -1,5 +1,5 @@
-## Contents
-1. <a href="#binaries">Getting Binaries</a>
+## Stable Diffusion
+1. <a href="#installation">Installation</a>
 1. <a href="#hello">&ldquo;Hello World!&rdquo;</a>
 1. <a href="#building">Building</a>
 

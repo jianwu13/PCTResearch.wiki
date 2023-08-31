@@ -51,17 +51,17 @@ Even when all dependencies perform well the aggregate impact of even 0.01% downt
 
 When everything is healthy the request flow can look like this:
 
-[[images/soa-1-640.png]]
+[[images/00156-104118578.png]]
 
 When one of many backend systems becomes latent it can block the entire user request:
 
-[[images/soa-2-640.png]]
+[[images/00024-104118493.png]]
 
 With high volume traffic a single backend dependency becoming latent can cause all resources to become saturated in seconds on all servers.
 
 Every point in an application that reaches out over the network or into a client library that might result in network requests is a source of potential failure.  Worse than failures, these applications can also result in increased latencies between services, which backs up queues, threads, and other system resources causing even more cascading failures across the system.
 
-[[images/soa-3-640.png]]
+[[images/00123-104118545.png]]
 
 These issues are exacerbated when network access is performed through a third-party client &mdash; a &ldquo;black box&rdquo; where implementation details are hidden and can change at any time, and network or resource configurations are different for each client library and often difficult to monitor and change. 
 
