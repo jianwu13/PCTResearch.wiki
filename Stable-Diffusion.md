@@ -366,6 +366,23 @@ torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
 
 ![](images/00257-104118679.png)
 
+<a name='system.environment'/>
+
+### Corresponding Windows System Environment
+followings are checked by programs
+```
+CUDA_HOME = C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.2
+CUDA_PATH = C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+PYTORCH_CUDA_ALLOC_CONF = garbage_collection_threshold:0.6,max_split_size_mb:4096
+PYTORCH_NO_CUDA_MEMORY_CACHING = 1
+XFORMERS_FORCE_DISABLE_TRITON = 1
+```
+maybe not correnponding
+```
+CUDA_PATH_V11_8 = C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+CUDA_PATH_V12_2 = C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.2
+```
+
 <a name='trouble.shooting'/>
 
 ### Trouble shooting
