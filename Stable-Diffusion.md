@@ -348,6 +348,7 @@ then execute <tt>webui-user.bat</tt>
 ```
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
 ```
+![](images/00257-104118679.png)
 
 <a name='trouble.shooting'/>
 
@@ -378,5 +379,4 @@ set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:4
 > So,set <tt>max_split_size_mb</tt> to a maximum integer value smaller than the minimum size of the video memory request when Out of Memory occurs.
 
 > That can ensure the feasibility of running large images while maximizing performance.
-
 
