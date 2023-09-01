@@ -10,7 +10,7 @@
 
 In a personal computing environment, it is inevitable that some of the many services will fail. PCTResearch is a library that helps you enable these distributed services through expert research and improve the overall resiliency of your personal systems.
 
-#### History of PCTResearch
+## History of PCTResearch
 
 PCTResearch evolved out of resilience engineering work began in 2023.
 
