@@ -186,8 +186,7 @@ torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
 torchmetrics              0.6.0                    pypi_0    pypi
 torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
 ```
-
-
+<!---
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> conda list | findstr torch
 open-clip-torch           2.7.0                    pypi_0    pypi
@@ -199,6 +198,7 @@ torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
 torchmetrics              0.6.0                    pypi_0    pypi
 torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
 ```
+-->
 <!---
 ------------------------------------------------------------------------
 ------------------------------------------------------------------------
