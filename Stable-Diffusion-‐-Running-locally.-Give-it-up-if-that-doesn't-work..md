@@ -9,14 +9,14 @@
     1. <a href="#python3.10.6"><tt>python3.10.6</tt></a>
     1. <a href="#anaconda3"><tt>Anaconda3</tt></a>
 1. <a href="#make.conda.env">Make conda environment</a>
-1. <a href="#download.and.installation">download & installation</a>
+1. <a href="#download.and.installation">Download & Installation</a>
     1. <a href="#stablediffusion"><tt>Installing stablediffusion</tt></a>
     1. <a href="#install.nvidia.cuda"><tt>Installing NVIDIA CUDA Toolkit</tt></a>
     1. <a href="#install.pytorch"><tt>Installing PyTorch</tt></a>
     1. <a href="#install.xformers"><tt>Installing xFormers</tt></a>
     1. <a href="#install.diffusers"><tt>Installing diffusers</tt></a>
     1. <a href="#triton"><tt>about triton</tt></a>
-1. <a href="#operation.confirmation">operation confirmation</a>
+1. <a href="#operation.confirmation">Operation Confirmation</a>
     1. <a href="#txt2img"><tt>scripts/txt2img.py</tt></a>
     1. <a href="#img2img"><tt>scripts/img2img.py</tt></a>
 1. <a href="#webui">Installing stable-diffusion-webui</a>
