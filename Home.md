@@ -34,7 +34,7 @@ Personal computer in complex environment have dozens of dependencies, each of wh
 
 Everybody worth enjoying personal computer life.
 
-When everything is healthy you can look personal computers like this:
+When everything is healthy you can look at personal computers like this:
 
 [[images/00156-104118578.png]]
 
@@ -42,6 +42,6 @@ or like this:
 
 [[images/00024-104118493.png]]
 
-
+or...:
 
 [[images/00123-104118545.png]]
