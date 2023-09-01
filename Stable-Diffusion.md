@@ -347,6 +347,8 @@ then execute <tt>webui-user.bat</tt>
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
 ```
 
+<a name='trouble.shooting'/>
+
 ### Trouble shooting
 
 <a name='out.of.memory'/>
