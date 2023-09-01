@@ -277,6 +277,9 @@ Upon successful installation, the code will automatically default to memory effi
 (diffusion_env) E:\stable_diffusion\stablediffusion> pip install -e .
 Successfully installed stable-diffusion-0.0.1
 ```
+
+<a name='install.diffusers'/>
+
 #### Installing diffusers
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> pip install git+https://github.com/huggingface/transformers
