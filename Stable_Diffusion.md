@@ -120,6 +120,7 @@ conda config --append channels nvidia
 > ```
 > You need to Install Rust from
 > [rust-lang.org](https://www.rust-lang.org/tools/install)
+```
 
 <a name='install.nvidia.cuda'/>
 
