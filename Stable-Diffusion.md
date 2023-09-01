@@ -248,10 +248,11 @@ Upon successful installation, the code will automatically default to memory effi
 <a name='install.stablediffusion'/>
 
 #### Installing stablediffusion (setup.py)
+```
 (diffusion_env) E:\stable_diffusion> cd stablediffusion\
 (diffusion_env) E:\stable_diffusion\stablediffusion> pip install -e .
 Successfully installed stable-diffusion-0.0.1
-
+```
 #### Installing diffusers
 ```
 (diffusion_env) E:\stable_diffusion> pip install git+https://github.com/huggingface/transformers
