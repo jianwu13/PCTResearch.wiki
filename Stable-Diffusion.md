@@ -337,7 +337,7 @@ set COMMANDLINE_ARGS=--xformers
 call webui.bat
 ```
 > [!IMPORTANT]
-> We need to install xformers for webui
+> We need to install xformers for webui.And It should be 0.0.20 not 0.0.22 at current condition.
 
 then execute <tt>webui-user.bat</tt>
 ```
