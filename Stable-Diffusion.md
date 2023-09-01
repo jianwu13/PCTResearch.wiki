@@ -300,7 +300,7 @@ from [stabilityai/stable-diffusion-2-1](https://huggingface.co/stabilityai/stabl
 python scripts/txt2img.py --prompt "a professional photograph of an astronaut riding a horse" --ckpt "E:\difwork\SD2.1-v\v2-1_768-ema-pruned.ckpt" --config "E:\stable_diffusion\stablediffusion\configs\stable-diffusion\v2-inference-v.yaml" --H 768 --W 768 --device cuda
 ```
 > [!NOTE]
-> txt2img.py makes 9 images. so take so long time and memory.<a href="#out.of.memory"><tt>Trouble shooting of Out of memory</tt></a>.If you can't fix this error,skip this.
+> txt2img.py makes 9 images. so take so long time and large memory.<a href="#out.of.memory"><tt>Trouble shooting of Out of memory</tt></a>.If you can't fix this error,skip this.
 
 <a name='img2img.py'/>
 
