@@ -10,10 +10,11 @@
     1. <a href="#anaconda3"><tt>Anaconda3</tt></a>
 1. <a href="#make.conda.env">Make conda environment</a>
 1. <a href="#download.and.installation">Download & Installation</a>
-    1. <a href="#stablediffusion"><tt>Installing stablediffusion</tt></a>
+    1. <a href="#stablediffusion"><tt>Installing stablediffusion (requirements.txt)</tt></a>
     1. <a href="#install.nvidia.cuda"><tt>Installing NVIDIA CUDA Toolkit</tt></a>
     1. <a href="#install.pytorch"><tt>Installing PyTorch</tt></a>
     1. <a href="#install.xformers"><tt>Installing xFormers</tt></a>
+    1. <a href="#install.stablediffusion"><tt>Installing stablediffusion (setup.py)</tt></a>
     1. <a href="#install.diffusers"><tt>Installing diffusers</tt></a>
     1. <a href="#triton"><tt>about triton</tt></a>
 1. <a href="#operation.confirmation">Operation Confirmation</a>
@@ -106,13 +107,13 @@ conda config --append channels nvidia
 
 <a name='stablediffusion'/>
 
-#### installing stablediffusion
+#### installing stablediffusion (requirements.txt)
 ```
 (diffusion_env) E:\> mkdir stable_diffusion
 (diffusion_env) E:\> cd stable_diffusion
 (diffusion_env) E:\stable_diffusion> git clone https://github.com/Stability-AI/stablediffusion.git
 (diffusion_env) E:\stable_diffusion> cd stablediffusion
-(diffusion_env) E:\stable_diffusion> pip install -r requirements.txt
+(diffusion_env) E:\stable_diffusion\stablediffusion> pip install -r requirements.txt
 
 > [!WARNING]
 > if you got following error 
@@ -244,9 +245,14 @@ Successfully installed xformers-0.0.22+18d9d9d.d20230901
 ```
 Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
 
-<a name='install.diffusers'/>
+<a name='install.stablediffusion'/>
 
-#### diffusers Installation
+#### Installing stablediffusion (setup.py)
+(diffusion_env) E:\stable_diffusion> cd stablediffusion\
+(diffusion_env) E:\stable_diffusion\stablediffusion> pip install -e .
+Successfully installed stable-diffusion-0.0.1
+
+#### Installing diffusers
 ```
 (diffusion_env) E:\stable_diffusion> pip install git+https://github.com/huggingface/transformers
 ```
