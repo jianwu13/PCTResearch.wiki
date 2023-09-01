@@ -58,10 +58,27 @@ activate env
 ```
 E:\> conda activate diffusion_env
 ```
-install and update conda
+for reference
 ```
-(diffusion_env) E:\> conda install conda
-(diffusion_env) E:\> conda update conda
+(diffusion_env) E:> conda list
+# packages in environment at C:\Users\kan\anaconda3\envs\diffusion_env:
+#
+# Name                    Version                   Build  Channel
+bzip2                     1.0.8                he774522_0
+ca-certificates           2023.05.30           haa95532_0
+libffi                    3.4.4                hd77b12b_0
+openssl                   1.1.1v               h2bbff1b_0
+pip                       23.2.1          py310haa95532_0
+python                    3.10.0               h96c0403_3
+setuptools                68.0.0          py310haa95532_0
+sqlite                    3.41.2               h2bbff1b_0
+tk                        8.6.12               h2bbff1b_0
+tzdata                    2023c                h04d1e81_0
+vc                        14.2                 h21ff451_1
+vs2015_runtime            14.27.29016          h5e58377_2
+wheel                     0.38.4          py310haa95532_0
+xz                        5.4.2                h8cc25b3_0
+zlib                      1.2.13               h8cc25b3_0
 ```
 
 <a name='download.and.installation'/>
