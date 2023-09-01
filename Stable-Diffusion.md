@@ -29,7 +29,7 @@
 ### Prerequisites
 I omit the following three prerequisite installations.
 
-Because there are many sites with installation instructions.
+Because there are many sites with installation instructions for these.
 
 <a name='git'/>
 
