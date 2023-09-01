@@ -45,6 +45,9 @@
 <a name='make.conda.env'/>
 
 ### Make conda environment for stable diffusion
+> [!IMPORTANT]
+> to activate conda environment need to use command prompt not powershell.
+
 Here we use environment name 'diffusion_env'.
 ```
 E:\> conda create --name diffusion_env python==3.10
@@ -86,6 +89,11 @@ Package    Version
 pip        23.2.1
 setuptools 68.0.0
 wheel      0.38.4
+```
+and maybe followings are needed.
+```
+conda config --append channels conda-forge
+conda config --append channels nvidia
 ```
 
 <a name='download.and.installation'/>
