@@ -348,6 +348,14 @@ then execute <tt>webui-user.bat</tt>
 ```
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
 ```
+** Gooooal!!! **
+
+for reference
+```
+conda list | findstr torch
+pip list | findstr torch
+```
+
 ![](images/00257-104118679.png)
 
 <a name='trouble.shooting'/>
