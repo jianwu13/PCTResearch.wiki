@@ -151,6 +151,7 @@ Both methods are straightforward and can be done.
 pytorch.org says Anaconda is our recommended package manager since it installs all dependencies.
 
 But we choice pip install.
+
 ![Screenshot of pytorch.org](images/pytorch_pip.png)
 
 It says
