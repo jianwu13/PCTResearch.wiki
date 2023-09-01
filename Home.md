@@ -8,7 +8,7 @@
 
 ## What Is PCTResearch?
 
-In a distributed environment, inevitably some of the many service dependencies will fail.  PCTResearch is a library that helps you control the interactions between these distributed services by adding latency tolerance and fault tolerance logic.  PCTResearch does this by isolating points of access between the services, stopping cascading failures across them, and providing fallback options, all of which improve your system&#8217;s overall resiliency.
+In a personal computing environment, it is inevitable that some of the many services will fail. PCTResearch is a library that helps you enable these distributed services through expert research and improve the overall resiliency of your personal systems.
 
 #### History of PCTResearch
 
@@ -16,44 +16,15 @@ PCTResearch evolved out of resilience engineering work began in 2023.
 
 The following links provide more context around PCTResearch and the challenges that it attempts to address:
 
-* [&ldquo;Making Netflix API More Resilient&rdquo;](http://techblog.netflix.com/2011/12/making-netflix-api-more-resilient.html)
-* [&ldquo;Fault Tolerance in a High Volume, Distributed System&rdquo;](http://techblog.netflix.com/2012/02/fault-tolerance-in-high-volume.html)
-* [&ldquo;Performance and Fault Tolerance for the Netflix API&rdquo;](https://speakerdeck.com/benjchristensen/performance-and-fault-tolerance-for-the-netflix-api-august-2012)
-* [&ldquo;Application Resilience in a Service-oriented Architecture&rdquo;](http://programming.oreilly.com/2013/06/application-resilience-in-a-service-oriented-architecture.html)
-* [&ldquo;Application Resilience Engineering & Operations at Netflix&rdquo;] (https://speakerdeck.com/benjchristensen/application-resilience-engineering-and-operations-at-netflix)
+* [none](none)
 
 <a name="purpose" />
 
 ## What Is PCTResearch For?
 
 PCTResearch is designed to do the following:
-* Stop cascading failures in a parsonal computer systems. 
-* Fail fast and rapidly recover. 
-* Fallback and gracefully degrade when possible.
-
-<a name="problem" />
-
-## What Problem Does PCTResearch Solve?
-
-Applications in complex distributed architectures have dozens of dependencies, each of which will inevitably fail at some point.  If the host application is not isolated from these external failures, it risks being taken down with them.
-
-For example, for an application that depends on 30 services where each service has 99.99% uptime, here is what you can expect:
-
->99.99<sup>30</sup>  =  99.7% uptime  
->0.3% of 1 billion requests = 3,000,000 failures  
->2+ hours downtime/month even if all dependencies have excellent uptime.  
-
-Reality is generally worse.
-
-Even when all dependencies perform well the aggregate impact of even 0.01% downtime on each of dozens of services equates to potentially hours a month of downtime __if you do not engineer the whole system for resilience__. 
-
-***
-
-## What Is PCTResearch For?
-
-PCTResearch is designed to do the following:
 * Stop failures in a personal computer system. 
-* Improve the efficiency of a personal computer system.
+* Improve efficiency in a personal computer system.
 
 <a name="problem" />
 
