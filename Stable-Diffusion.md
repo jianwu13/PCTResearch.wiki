@@ -10,11 +10,10 @@
     1. <a href="#anaconda3"><tt>Anaconda3</tt></a>
 1. <a href="#make.conda.env">Make conda environment</a>
 1. <a href="#download.and.installation">Download & Installation</a>
-    1. <a href="#stablediffusion"><tt>Installing stablediffusion (requirements.txt)</tt></a>
+    1. <a href="#stablediffusion"><tt>Installing stablediffusion</tt></a>
     1. <a href="#install.nvidia.cuda"><tt>Installing NVIDIA CUDA Toolkit</tt></a>
     1. <a href="#install.pytorch"><tt>Installing PyTorch</tt></a>
     1. <a href="#install.xformers"><tt>Installing xFormers</tt></a>
-    1. <a href="#install.stablediffusion"><tt>Installing stablediffusion (setup.py)</tt></a>
     1. <a href="#install.diffusers"><tt>Installing diffusers</tt></a>
     1. <a href="#triton"><tt>about triton</tt></a>
 1. <a href="#operation.confirmation">Operation Confirmation</a>
@@ -265,24 +264,17 @@ then
 -->
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> pip install git+https://github.com/facebookresearch/xformers
-Successfully installed xformers-0.0.22+18d9d9d.d20230901
+Successfully installed xformers-0.0.22+cfad52d.d2023090
 ```
 Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
-
-<a name='install.stablediffusion'/>
-
-#### Installing stablediffusion (setup.py)
-```
-(diffusion_env) E:\stable_diffusion> cd stablediffusion\
-(diffusion_env) E:\stable_diffusion\stablediffusion> pip install -e .
-Successfully installed stable-diffusion-0.0.1
-```
 
 <a name='install.diffusers'/>
 
 #### Installing diffusers
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> pip install git+https://github.com/huggingface/transformers
+      Successfully uninstalled transformers-4.19.2
+Successfully installed safetensors-0.3.3 transformers-4.33.0.dev0
 ```
 
 <a name='triton'/>
@@ -313,6 +305,8 @@ from [stabilityai/stable-diffusion-2-1](https://huggingface.co/stabilityai/stabl
 we need to download [SD2.1-base\v2-1_512-ema-pruned.ckpt](https://huggingface.co/stabilityai/stable-diffusion-2-1-base/blob/main/v2-1_512-ema-pruned.ckpt)
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> python scripts/img2img.py --prompt "To create a commentary on modern technology and classical art, use an art style like Pop Art that often addresses cultural themes. Clearly mention the juxtaposition of elements. Pop Art painting of a modern smartphone with classic art pieces appearing on the screen." --init-img "E:\difwork\SD2.1-base\sample.png" --strength 0.8 --ckpt "E:\difwork\SD2.1-base\v2-1_512-ema-pruned.ckpt"
+outputs/img2img-samples
+Enjoy.
 ```
 
 <a name='webui'/>
