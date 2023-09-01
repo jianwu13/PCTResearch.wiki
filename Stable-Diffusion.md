@@ -27,6 +27,9 @@
 <a name='prerequisites'/>
 
 ### Prerequisites
+I omit the following three prerequisite installations.
+
+Because there are many sites with installation instructions.
 
 <a name='git'/>
 
