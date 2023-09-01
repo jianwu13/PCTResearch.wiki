@@ -1,4 +1,4 @@
-## Stable Diffusion
+## Stable Diffusion - Running locally. Give it up if that doesn't work.
 1. <a href="#win11installation">Windows11 Installation</a>
 
 <a name="win11installation" />
