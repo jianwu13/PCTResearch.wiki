@@ -61,7 +61,7 @@ git commit
 
 <a name="links" />
 
-# Links
+## Links
 ```
 This site was built using [GitHub Pages](https://pages.github.com/).
 ```
@@ -168,7 +168,7 @@ Cells can vary in width and do not need to be perfectly aligned within columns. 
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
 
-### Formatting content within your table
+## Formatting content within your table
 You can use formatting such as links, inline code blocks, and text styling within your table:
 | Command | Description |
 | --- | --- |
