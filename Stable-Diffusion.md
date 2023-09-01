@@ -352,8 +352,22 @@ then execute <tt>webui-user.bat</tt>
 
 for reference
 ```
-conda list | findstr torch
-pip list | findstr torch
+(diffusion_env) E:\webui\stable-diffusion-webui>python
+>>> import torch
+>>> print(torch.__version__)
+2.1.0.dev20230817+cu121
+>>> torch.cuda.is_available()
+True
+>>> exit()
+```
+```
+(diffusion_env) E:\webui\stable-diffusion-webui>conda list | findstr torch
+open-clip-torch           2.7.0                    pypi_0    pypi
+pytorch-lightning         1.4.2                    pypi_0    pypi
+torch                     2.1.0.dev20230817+cu121          pypi_0    pypi
+torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
+torchmetrics              0.6.0                    pypi_0    pypi
+torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
 ```
 
 ![](images/00257-104118679.png)
