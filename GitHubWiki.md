@@ -244,6 +244,6 @@ A footnote can also have multiple lines[^2].
 
 ## Images
 ```
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](images/00135-104118557.png)
+![](images/00135-104118557.png)
 ```
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](images/00135-104118557.png)
+![](images/00135-104118557.png)
