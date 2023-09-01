@@ -154,9 +154,9 @@ But we choice pip install.
 ![Screenshot of pytorch.org](images/pytorch_pip.png)
 
 It says
-
+```
 pip3 install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu121
-
+```
 But we execute more precisely,
 ```
 (diffusion_env) E:\stable_diffusion> pip install --pre torch==2.1.0.dev20230817+cu121 torchvision==0.16.0.dev20230818+cu121 torchaudio==2.1.0.dev20230818+cu121 --index-url https://download.pytorch.org/whl/nightly/cu121
