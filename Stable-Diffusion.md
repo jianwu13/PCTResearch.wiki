@@ -1,4 +1,4 @@
-## Stable Diffusion - Run locally. Abandon if this doesn't work.
+## Stable Diffusion Version 2 - Run locally. Abandon if this doesn't work.
 1. <a href="#win11installation">Windows11 Installation</a>
 
 <a name="win11installation" />
@@ -264,7 +264,7 @@ Installation needs a somewhat recent version of nvcc and gcc/g++
 then
 -->
 ```
-(diffusion_env) E:\stable_diffusion> pip install git+https://github.com/facebookresearch/xformers
+(diffusion_env) E:\stable_diffusion\stablediffusion> pip install git+https://github.com/facebookresearch/xformers
 Successfully installed xformers-0.0.22+18d9d9d.d20230901
 ```
 Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
@@ -279,7 +279,7 @@ Successfully installed stable-diffusion-0.0.1
 ```
 #### Installing diffusers
 ```
-(diffusion_env) E:\stable_diffusion> pip install git+https://github.com/huggingface/transformers
+(diffusion_env) E:\stable_diffusion\stablediffusion> pip install git+https://github.com/huggingface/transformers
 ```
 
 <a name='triton'/>
@@ -299,7 +299,7 @@ I Installied from vcpkg but xformers can't recognize triton.
 download <tt>v2-1_768-ema-pruned.ckpt</tt>
 from [stabilityai/stable-diffusion-2-1](https://huggingface.co/stabilityai/stable-diffusion-2-1/blob/main/v2-1_768-ema-pruned.ckpt)
 ```
-python scripts/txt2img.py --prompt "a professional photograph of an astronaut riding a horse" --ckpt "E:\difwork\SD2.1-v\v2-1_768-ema-pruned.ckpt" --config "E:\stable_diffusion\stablediffusion\configs\stable-diffusion\v2-inference-v.yaml" --H 768 --W 768 --device cuda
+(diffusion_env) E:\stable_diffusion\stablediffusion> python scripts/txt2img.py --prompt "a professional photograph of an astronaut riding a horse" --ckpt "E:\difwork\SD2.1-v\v2-1_768-ema-pruned.ckpt" --config "E:\stable_diffusion\stablediffusion\configs\stable-diffusion\v2-inference-v.yaml" --H 768 --W 768 --device cuda
 ```
 > [!NOTE]
 > txt2img.py makes 9 images.So it takes so much time and large memory.<a href="#out.of.memory"><tt>Trouble shooting of Out of memory</tt></a>.If you can't fix this error,skip this.
@@ -307,6 +307,10 @@ python scripts/txt2img.py --prompt "a professional photograph of an astronaut ri
 <a name='img2img.py'/>
 
 #### img2img.py
+we need to download [SD2.1-base\v2-1_512-ema-pruned.ckpt](https://huggingface.co/stabilityai/stable-diffusion-2-1-base/blob/main/v2-1_512-ema-pruned.ckpt)
+```
+(diffusion_env) E:\stable_diffusion\stablediffusion> python scripts/img2img.py --prompt "To create a commentary on modern technology and classical art, use an art style like Pop Art that often addresses cultural themes. Clearly mention the juxtaposition of elements. Pop Art painting of a modern smartphone with classic art pieces appearing on the screen." --init-img "E:\difwork\SD2.1-base\sample.png" --strength 0.8 --ckpt "E:\difwork\SD2.1-base\v2-1_512-ema-pruned.ckpt"
+```
 
 <a name='webui'/>
 
