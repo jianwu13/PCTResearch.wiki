@@ -256,11 +256,13 @@ torchvision               0.15.2                   pypi_0    pypi
 <a name='install.xformers'/>
 
 #### Installing xFormers
+<!---
 Installation needs a somewhat recent version of nvcc and gcc/g++
 ```
 (diffusion_env) E:\stable_diffusion> conda install -c "conda-forge/label/gcc7" go_win-64
 ```
 then
+-->
 ```
 (diffusion_env) E:\stable_diffusion> pip install git+https://github.com/facebookresearch/xformers
 Successfully installed xformers-0.0.22+18d9d9d.d20230901
