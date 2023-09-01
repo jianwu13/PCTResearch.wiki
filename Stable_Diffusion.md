@@ -1,15 +1,64 @@
 ## Stable Diffusion
-1. <a href="#installation">Installation</a>
+1. <a href="#win11installation">Windows11 Installation</a>
 1. <a href="#hello">&ldquo;Hello World!&rdquo;</a>
 1. <a href="#building">Building</a>
 
-<a name="installation" />
+<a name="win11installation" />
 
-## Getting Binaries
+## Windows11 Installation
+1. <a href="#prerequisites">Prerequisites</a>
+    1. <a href="#git"><tt>git</tt></a>
+    1. <a href="#python3.10.6"><tt>python3.10.6</tt></a>
+    1. <a href="#anaconda3"><tt>Anaconda3</tt></a>
+1. <a href="#make.conda.env">Make conda environment</a>
+    1. <a href="#git"><tt>git</tt></a>
 
-Binaries and dependency information for Maven, Ivy, Gradle and others can be found at [http://search.maven.org](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.netflix.hystrix%22%20AND%20a%3A%22hystrix-core%22).
+<a name='prerequisites'/>
 
-Example for Maven:
+### Prerequisites
+
+<a name='git'/>
+
+#### git
+[Git for Windows](https://gitforwindows.org/)
+
+[TortoiseGit](https://tortoisegit.org/download/)\(optional)
+
+<a name='python3.10.6'/>
+
+#### python3.10.6
+[https://www.python.org/](https://www.python.org/)
+> [!WARNING]
+> python3.10.6 is strongly recommended, other versions of python may cause some problems.
+
+<a name='anaconda3'/>
+
+#### Anaconda3
+[Anaconda](https://www.anaconda.com/download)
+
+<a name='make.conda.env'/>
+
+### Make conda environment for stable diffusion
+Here we use environment name 'diffusion_env'.
+```
+conda create --name diffusion_env python==3.10
+```
+activate env
+```
+conda activate diffusion_env
+```
+install and update conda
+```
+conda install conda
+conda update conda
+```
+
+
+
+
+
+
+
 
 ```xml
 <dependency>
