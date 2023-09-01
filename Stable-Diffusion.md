@@ -174,10 +174,11 @@ But we execute more precisely,
 2.1.0.dev20230817+cu121
 >>> torch.cuda.is_available()
 True
+>>> exit()
 ```
 for reference
 ```
-conda list | findstr torch
+(diffusion_env) E:\stable_diffusion\stablediffusion> conda list | findstr torch
 open-clip-torch           2.7.0                    pypi_0    pypi
 pytorch-cuda              11.8                 h24eeafa_5    pytorch
 pytorch-lightning         1.4.2                    pypi_0    pypi
