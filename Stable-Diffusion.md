@@ -136,7 +136,7 @@ maybe 11.8 is recommended
 
 [CUDA Toolkit 11.8 Downloads](https://developer.nvidia.com/cuda-11-8-0-download-archive)
 ```
-(diffusion_env) E:\stable_diffusion> conda install cudatoolkit
+(diffusion_env) E:\stable_diffusion\stablediffusion> conda install cudatoolkit
 ```
 
 <a name='install.pytorch'/>
@@ -160,7 +160,7 @@ pip3 install --pre torch torchvision torchaudio --index-url https://download.pyt
 ```
 But we execute more precisely,
 ```
-(diffusion_env) E:\stable_diffusion> pip install --pre torch==2.1.0.dev20230817+cu121 torchvision==0.16.0.dev20230818+cu121 torchaudio==2.1.0.dev20230818+cu121 --index-url https://download.pytorch.org/whl/nightly/cu121
+(diffusion_env) E:\stable_diffusion\stablediffusion> pip install --pre torch==2.1.0.dev20230817+cu121 torchvision==0.16.0.dev20230818+cu121 torchaudio==2.1.0.dev20230818+cu121 --index-url https://download.pytorch.org/whl/nightly/cu121
 ```
 > [!IMPORTANT]
 > This is one of the most important checkpoints. 
@@ -168,6 +168,7 @@ But we execute more precisely,
 > Check it!
 
 ```
+(diffusion_env) E:\stable_diffusion\stablediffusion> python
 >>> import torch
 >>> print(torch.__version__)
 2.1.0.dev20230817+cu121
