@@ -58,7 +58,7 @@ Because there are many sites with installation instructions for these.
 
 Here we use environment name 'diffusion_env'.
 ```
-E:\> conda create --name diffusion_env python==3.10
+E:\> conda create --name diffusion_env python==3.10.6
 ```
 Location of envs are
 ```
