@@ -285,7 +285,7 @@ python scripts/txt2img.py --prompt "a professional photograph of an astronaut ri
 Edit the webui-user.bat to include --xformers (--reinstall-xformers) for the command line arguments as well as
 the desired package version. Then run the webui-user.bat as normal.
 
-Example:
+webui-user.bat:
 ```
 @echo off
 
@@ -297,6 +297,9 @@ set COMMANDLINE_ARGS=--xformers
 
 call webui.bat
 ```
+> [!IMPORTANT]
+> We need to install xformers for webui
+
 then execute <tt>webui-user.bat</tt>
 ```
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
