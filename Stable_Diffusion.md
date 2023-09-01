@@ -13,7 +13,7 @@
     1. <a href="#stablediffusion"><tt>Installing stablediffusion</tt></a>
     1. <a href="#install.nvidia.cuda"><tt>Installing NVIDIA CUDA Toolkit</tt></a>
     1. <a href="#install.pytorch"><tt>Installing PyTorch</tt></a>
-
+    1. <a href="#install.xformers"><tt>Installing xFormers</tt></a>
 
 <a name='prerequisites'/>
 
@@ -139,6 +139,18 @@ So here we alternatively run the following more specific install command.
 > >>> torch.cuda.is_available()
 > True
 
+<a name='install.xformers'/>
+
+#### Installing xFormers
+Installation needs a somewhat recent version of nvcc and gcc/g++
+```
+(diffusion_env) E:\stable_diffusion> conda install -c "conda-forge/label/gcc7" go_win-64
+```
+then
+```
+(diffusion_env) E:\stable_diffusion> pip install git+https://github.com/facebookresearch/xformers
+```
+Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
 
 
 
