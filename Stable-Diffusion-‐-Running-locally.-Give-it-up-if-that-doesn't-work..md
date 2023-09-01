@@ -211,7 +211,7 @@ So here we alternatively run the following more specific install command.
 
 for reference
 ```
-(diffusion_env) E:\stable_diffusion\stablediffusion>conda list | findstr torch
+(diffusion_env) E:\stable_diffusion\stablediffusion> conda list | findstr torch
 open-clip-torch           2.7.0                    pypi_0    pypi
 pytorch                   1.12.1          py3.10_cuda11.3_cudnn8_0    pytorch
 pytorch-cuda              11.8                 h24eeafa_5    pytorch
@@ -276,4 +276,28 @@ python scripts/txt2img.py --prompt "a professional photograph of an astronaut ri
 <a name='webui'/>
 
 ### installing stable-diffusion-webui
+[stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 
+(diffusion_env) E:\stable_diffusion\stablediffusion> cd ..
+(diffusion_env) E:\stable_diffusion> git clone https://github.com/huchenlei/sd-webui-openpose-editor.git
+(diffusion_env) E:\stable_diffusion> cd stable-diffusion-webui
+
+Edit the webui-user.bat to include --xformers (--reinstall-xformers) for the command line arguments as well as
+the desired package version. Then run the webui-user.bat as normal.
+
+Example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set XFORMERS_PACKAGE=xformers==0.0.20
+set COMMANDLINE_ARGS=--xformers
+
+call webui.bat
+```
+then execute <tt>webui-user.bat</tt>
+```
+(diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
+```
