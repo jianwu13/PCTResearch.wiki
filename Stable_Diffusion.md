@@ -79,6 +79,13 @@ vs2015_runtime            14.27.29016          h5e58377_2
 wheel                     0.38.4          py310haa95532_0
 xz                        5.4.2                h8cc25b3_0
 zlib                      1.2.13               h8cc25b3_0
+
+(diffusion_env) E:\stable_diffusion>pip list
+Package    Version
+---------- -------
+pip        23.2.1
+setuptools 68.0.0
+wheel      0.38.4
 ```
 
 <a name='download.and.installation'/>
