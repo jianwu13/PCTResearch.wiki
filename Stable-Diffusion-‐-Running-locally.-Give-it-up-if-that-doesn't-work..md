@@ -145,9 +145,11 @@ There are two method.
 
 Both methods are straightforward and can be done.
 
-But pytorch.org says Anaconda is our recommended package manager since it installs all dependencies.
+pytorch.org says Anaconda is our recommended package manager since it installs all dependencies.
 
-But..
+But we choice pip install.
+![Screenshot of pytorch.org](images/pytorch_pip.png)
+
 ```
 (diffusion_env) E:\stable_diffusion> pip install --pre torch==2.1.0.dev20230817+cu121 torchvision==0.16.0.dev20230818+cu121 torchaudio==2.1.0.dev20230818+cu121 --index-url https://download.pytorch.org/whl/nightly/cu121
 ```
@@ -175,6 +177,7 @@ torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
 torchmetrics              0.6.0                    pypi_0    pypi
 torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
 ```
+<!---
 ------------------------------------------------------------------------
 ------------------------------------------------------------------------
 so here we use Method 1
@@ -182,7 +185,7 @@ so here we use Method 1
 check [pytorch.org](https://pytorch.org/get-started/locally/)
 Select your preferences and run the install command.
 
-![Screenshot of a pytorch.org](images/pytorch_dif_py310.png)
+![Screenshot of pytorch.org](images/pytorch_dif_py310.png)
 
 It says
 
@@ -222,6 +225,7 @@ torchvision               0.15.2                   pypi_0    pypi
 
 ------------------------------------------------------------------------
 ------------------------------------------------------------------------
+-->
 
 
 <a name='install.xformers'/>
