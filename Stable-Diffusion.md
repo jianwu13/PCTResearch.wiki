@@ -19,7 +19,7 @@
     1. <a href="#triton"><tt>about triton</tt></a>
 1. <a href="#operation.confirmation">Operation Confirmation</a>
     1. <a href="#txt2img"><tt>scripts/txt2img.py</tt></a>
-    1. <a href="#img2img"><tt>scripts/img2img.py</tt></a>
+    1. <a href="#img2img.py"><tt>scripts/img2img.py</tt></a>
 1. <a href="#webui">Installing stable-diffusion-webui</a>
 1. <a href="#trouble.shooting">Trouble shooting</a>
     1. <a href="#out.of.memory"><tt>Out of memory</tt></a>
@@ -293,7 +293,7 @@ I Installied from vcpkg but xformers can't recognize triton.
 
 ### Operation Confirmation
 
-<a name='txt2img'/>
+<a name='txt2img.py'/>
 
 #### txt2img.py
 download <tt>v2-1_768-ema-pruned.ckpt</tt>
