@@ -1,5 +1,6 @@
 * [Home](https://github.com/jianwu13/PCTResearch/wiki)
 * [Stable Diffusion](https://github.com/jianwu13/PCTResearch/wiki/Stable_Diffusion)
+* [GitHub Wiki](https://github.com/jianwu13/PCTResearch/wiki/GitHubWiki)
 <!---
 * [How it Works](https://github.com/jianwu13/PCTResearch/wiki/How-it-Works)
 * [How To Use](https://github.com/jianwu13/PCTResearch/wiki/How-To-Use)
