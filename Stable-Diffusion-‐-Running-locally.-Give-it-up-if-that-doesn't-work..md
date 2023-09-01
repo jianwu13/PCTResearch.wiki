@@ -19,6 +19,7 @@
 1. <a href="#operation.confirmation">operation confirmation</a>
     1. <a href="#txt2img"><tt>scripts/txt2img.py</tt></a>
     1. <a href="#img2img"><tt>scripts/img2img.py</tt></a>
+1. <a href="#webui">installing stable-diffusion-webui</a>
 
 <a name='prerequisites'/>
 
@@ -268,4 +269,7 @@ python scripts/txt2img.py --prompt "a professional photograph of an astronaut ri
 
 #### img2img.py
 
+<a name='webui'/>
+
+### installing stable-diffusion-webui
 
