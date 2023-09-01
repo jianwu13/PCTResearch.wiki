@@ -20,6 +20,8 @@
     1. <a href="#txt2img"><tt>scripts/txt2img.py</tt></a>
     1. <a href="#img2img"><tt>scripts/img2img.py</tt></a>
 1. <a href="#webui">Installing stable-diffusion-webui</a>
+1. <a href="#trouble.shooting">Trouble shooting</a>
+    1. <a href="#out.of.memory"><tt>Out of memory</tt></a>
 
 <a name='prerequisites'/>
 
@@ -304,3 +306,32 @@ then execute <tt>webui-user.bat</tt>
 ```
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
 ```
+
+### Trouble shooting
+
+<a name='out.of.memory'/>
+
+#### Out of memory
+```
+torch.cuda.OutOfMemoryError: CUDA out of memory.
+```
+edit windows system environment variables
+```
+set PYTORCH_NO_CUDA_MEMORY_CACHING=1
+
+set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:32
+set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:1024
+set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:4096
+```
+> [!NOTE]
+> About <tt>max_split_size_mb</tt>
+
+> <tt>max_split_size_mb</tt> prevents the native allocator from splitting blocks larger than this size (in MB).
+
+> Default value is unlimited.So easily cause Out of Memory.
+
+> So,set <tt>max_split_size_mb</tt> to a maximum integer value smaller than the minimum size of the video memory request when Out of Memory occurs.
+
+> That can ensure the feasibility of running large images while maximizing performance.
+
+
