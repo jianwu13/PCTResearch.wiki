@@ -171,7 +171,7 @@ So here we alternatively run the following more specific install command.
 > (diffusion_env) E:\stable_diffusion> python
 > >>> import torch
 > >>> print(torch.__version__)
-> 2.0.1
+> 2.0.1 (or 1.12.1)
 > >>> torch.cuda.is_available()
 > True
 
