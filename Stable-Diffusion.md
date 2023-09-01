@@ -342,6 +342,9 @@ call webui.bat
 then execute <tt>webui-user.bat</tt>
 ```
 (diffusion_env) E:\stable_diffusion\stable-diffusion-webui> webui-user.bat
+              Running on local URL:  http://127.0.0.1:7860
+Applying attention optimization: xformers... done.
+...
 ```
 ** Gooooal!!! **
 
