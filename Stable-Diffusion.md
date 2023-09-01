@@ -180,6 +180,17 @@ for reference
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> conda list | findstr torch
 open-clip-torch           2.7.0                    pypi_0    pypi
+pytorch-lightning         1.4.2                    pypi_0    pypi
+torch                     2.1.0.dev20230817+cu121          pypi_0    pypi
+torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
+torchmetrics              0.6.0                    pypi_0    pypi
+torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
+```
+
+
+```
+(diffusion_env) E:\stable_diffusion\stablediffusion> conda list | findstr torch
+open-clip-torch           2.7.0                    pypi_0    pypi
 pytorch-cuda              11.8                 h24eeafa_5    pytorch
 pytorch-lightning         1.4.2                    pypi_0    pypi
 pytorch-mutex             1.0                        cuda    pytorch
