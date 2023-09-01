@@ -322,7 +322,7 @@ we need to download [SD2.1-base\v2-1_512-ema-pruned.ckpt](https://huggingface.co
 
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> cd ..
-(diffusion_env) E:\stable_diffusion> git clone https://github.com/huchenlei/sd-webui-openpose-editor.git
+(diffusion_env) E:\stable_diffusion> git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
 (diffusion_env) E:\stable_diffusion> cd stable-diffusion-webui
 ```
 
