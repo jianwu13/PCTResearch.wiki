@@ -131,6 +131,9 @@ conda config --append channels nvidia
 maybe 11.8 is recommended
 
 [CUDA Toolkit 11.8 Downloads](https://developer.nvidia.com/cuda-11-8-0-download-archive)
+```
+(diffusion_env) E:\stable_diffusion> conda install cudatoolkit
+```
 
 <a name='install.pytorch'/>
 
@@ -143,6 +146,36 @@ Both methods are straightforward and can be done.
 
 But pytorch.org says Anaconda is our recommended package manager since it installs all dependencies.
 
+But..
+```
+(diffusion_env) E:\stable_diffusion> pip install --pre torch==2.1.0.dev20230817+cu121 torchvision==0.16.0.dev20230818+cu121 torchaudio==2.1.0.dev20230818+cu121 --index-url https://download.pytorch.org/whl/nightly/cu121
+```
+> [!IMPORTANT]
+> This is one of the most important checkpoints. 
+> At this point torch.cuda should be available. 
+> Check it!
+
+```
+>>> import torch
+>>> print(torch.__version__)
+2.1.0.dev20230817+cu121
+>>> torch.cuda.is_available()
+True
+```
+for reference
+```
+conda list | findstr torch
+open-clip-torch           2.7.0                    pypi_0    pypi
+pytorch-cuda              11.8                 h24eeafa_5    pytorch
+pytorch-lightning         1.4.2                    pypi_0    pypi
+pytorch-mutex             1.0                        cuda    pytorch
+torch                     2.1.0.dev20230817+cu121          pypi_0    pypi
+torchaudio                2.1.0.dev20230818+cu121          pypi_0    pypi
+torchmetrics              0.6.0                    pypi_0    pypi
+torchvision               0.16.0.dev20230818+cu121          pypi_0    pypi
+```
+------------------------------------------------------------------------
+------------------------------------------------------------------------
 so here we use Method 1
 
 check [pytorch.org](https://pytorch.org/get-started/locally/)
@@ -163,17 +196,14 @@ So here we alternatively run the following more specific install command.
 ```
 (diffusion_env) E:\stable_diffusion> conda install pytorch==1.12.1 torchvision==0.13.1 torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
 ```
-> [!IMPORTANT]
-> This is one of the most important checkpoints. 
-> At this point torch.cuda should be available. 
-> Check it!
-> ```
+```
 > (diffusion_env) E:\stable_diffusion> python
 > >>> import torch
 > >>> print(torch.__version__)
 > 2.0.1 (or 1.12.1)
 > >>> torch.cuda.is_available()
 > True
+```
 
 for reference
 ```
@@ -189,6 +219,10 @@ torchmetrics              0.6.0                    pypi_0    pypi
 torchvision               0.15.2                   pypi_0    pypi
 ```
 
+------------------------------------------------------------------------
+------------------------------------------------------------------------
+
+
 <a name='install.xformers'/>
 
 #### Installing xFormers
@@ -199,6 +233,7 @@ Installation needs a somewhat recent version of nvcc and gcc/g++
 then
 ```
 (diffusion_env) E:\stable_diffusion> pip install git+https://github.com/facebookresearch/xformers
+Successfully installed xformers-0.0.22+18d9d9d.d20230901
 ```
 Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
 
@@ -208,10 +243,6 @@ Upon successful installation, the code will automatically default to memory effi
 ```
 (diffusion_env) E:\stable_diffusion> pip install git+https://github.com/huggingface/transformers
 ```
-Check if 🤗 Transformers has been properly installed by running the following command:
-```
-python -c "from transformers import pipeline; print(pipeline('sentiment-analysis')('I love you'))"
-```
 
 <a name='triton'/>
 
@@ -220,7 +251,6 @@ Set Windows environment <tt>XFORMERS_FORCE_DISABLE_TRITON=1</tt>
 
 I Installied from vcpkg but xformers can't recognize triton.
 
-
 <a name='operation.confirmation'/>
 
 ### Operation Confirmation
@@ -228,6 +258,11 @@ I Installied from vcpkg but xformers can't recognize triton.
 <a name='txt2img'/>
 
 #### txt2img.py
+download <tt>v2-1_768-ema-pruned.ckpt</tt>
+from [stabilityai/stable-diffusion-2-1](https://huggingface.co/stabilityai/stable-diffusion-2-1/blob/main/v2-1_768-ema-pruned.ckpt)
+```
+python scripts/txt2img.py --prompt "a professional photograph of an astronaut riding a horse" --ckpt "E:\difwork\SD2.1-v\v2-1_768-ema-pruned.ckpt" --config "E:\stable_diffusion\stablediffusion\configs\stable-diffusion\v2-inference-v.yaml" --H 768 --W 768 --device cuda
+```
 
 <a name='img2img.py'/>
 
