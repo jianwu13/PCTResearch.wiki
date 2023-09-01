@@ -202,7 +202,7 @@ python -c "from transformers import pipeline; print(pipeline('sentiment-analysis
 <a name='triton'/>
 
 #### about triton
-Set Windows environment 'XFORMERS_FORCE_DISABLE_TRITON=1'
+Set Windows environment <tt>XFORMERS_FORCE_DISABLE_TRITON=1</tt>
 
 I Installied from vcpkg but xformers can't recognize triton.
 
