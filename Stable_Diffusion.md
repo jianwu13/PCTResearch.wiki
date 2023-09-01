@@ -109,9 +109,7 @@ conda config --append channels nvidia
 (diffusion_env) E:\stable_diffusion> git clone https://github.com/Stability-AI/stablediffusion.git
 (diffusion_env) E:\stable_diffusion> cd stablediffusion
 (diffusion_env) E:\stable_diffusion> pip install -r requirements.txt
-...
-Successfully built stable-diffusion tokenizers
-```
+
 > [!WARNING]
 > if you got following error 
 > ```
