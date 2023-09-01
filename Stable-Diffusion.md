@@ -314,6 +314,7 @@ then execute <tt>webui-user.bat</tt>
 <a name='out.of.memory'/>
 
 #### Out of memory
+If you got error like following,
 ```
 torch.cuda.OutOfMemoryError: CUDA out of memory.
 ```
