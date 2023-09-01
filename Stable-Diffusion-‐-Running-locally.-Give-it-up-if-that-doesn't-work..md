@@ -14,7 +14,8 @@
     1. <a href="#install.nvidia.cuda"><tt>Installing NVIDIA CUDA Toolkit</tt></a>
     1. <a href="#install.pytorch"><tt>Installing PyTorch</tt></a>
     1. <a href="#install.xformers"><tt>Installing xFormers</tt></a>
-    1. <a href="#install.diffusers "><tt>Installing diffusers</tt></a>
+    1. <a href="#install.diffusers"><tt>Installing diffusers</tt></a>
+    1. <a href="#triton"><tt>about triton</tt></a>
 1. <a href="#operation.confirmation">operation confirmation</a>
     1. <a href="#txt2img"><tt>scripts/txt2img.py</tt></a>
     1. <a href="#img2img"><tt>scripts/img2img.py</tt></a>
@@ -187,7 +188,7 @@ then
 ```
 Upon successful installation, the code will automatically default to memory efficient attention for the self- and cross-attention layers in the U-Net and autoencoder.
 
-<a name='install.diffusers '/>
+<a name='install.diffusers'/>
 
 #### diffusers Installation
 ```
@@ -197,6 +198,14 @@ Check if 🤗 Transformers has been properly installed by running the following 
 ```
 python -c "from transformers import pipeline; print(pipeline('sentiment-analysis')('I love you'))"
 ```
+
+<a name='triton'/>
+
+#### about triton
+Set Windows environment 'XFORMERS_FORCE_DISABLE_TRITON=1'
+
+I Installied from vcpkg but xformers can't recognize triton.
+
 
 <a name='operation.confirmation'/>
 
@@ -209,3 +218,5 @@ python -c "from transformers import pipeline; print(pipeline('sentiment-analysis
 <a name='img2img.py'/>
 
 #### img2img.py
+
+
