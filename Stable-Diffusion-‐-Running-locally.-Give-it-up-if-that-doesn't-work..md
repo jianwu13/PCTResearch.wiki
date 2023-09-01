@@ -175,6 +175,20 @@ So here we alternatively run the following more specific install command.
 > >>> torch.cuda.is_available()
 > True
 
+for reference
+```
+(diffusion_env) E:\stable_diffusion\stablediffusion>conda list | findstr torch
+open-clip-torch           2.7.0                    pypi_0    pypi
+pytorch                   1.12.1          py3.10_cuda11.3_cudnn8_0    pytorch
+pytorch-cuda              11.8                 h24eeafa_5    pytorch
+pytorch-lightning         1.4.2                    pypi_0    pypi
+pytorch-mutex             1.0                        cuda    pytorch
+torch                     2.0.1                    pypi_0    pypi
+torchaudio                0.12.1              py310_cu113    pytorch
+torchmetrics              0.6.0                    pypi_0    pypi
+torchvision               0.15.2                   pypi_0    pypi
+```
+
 <a name='install.xformers'/>
 
 #### Installing xFormers
