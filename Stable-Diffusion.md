@@ -44,7 +44,7 @@ Because there are many sites with installation instructions for these.
 #### python3.10.6
 [https://www.python.org/](https://www.python.org/)
 > [!WARNING]
-> python3.10.6 is strongly recommended, other versions of python may cause some problems.
+> python3.10.6 was recommended,but 
 > 2023/09/03 Operation has been confirmed in python3.11.4
 
 <a name='anaconda3'/>
