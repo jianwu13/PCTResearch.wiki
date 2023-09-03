@@ -11,9 +11,6 @@ Click Custom instructions
 
 ![ChatGPT_Custom_Instructions2](images/chatgpttips2.png)
 
-
-![ChatGPT_Custom_Instructions3](images/chatgpttips3.png)
-
 What would you like ChatGPT to know about you to provide better
 responses?
 ```
@@ -26,3 +23,6 @@ Correct my questions for spelling and grammar mistakes.
 And give me more natural expressions.
 And then give me an answer to my question.
 ```
+
+![ChatGPT_Custom_Instructions3](images/chatgpttips3.png)
+
