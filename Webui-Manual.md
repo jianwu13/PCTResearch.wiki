@@ -5,14 +5,47 @@
 <a name="webui.folder" />
 
 ### folder structure
-|Type|Extension|Placing Location|
-| :---         |     :---      |          :--- |
-|Base Models | .ckpt or .safetensors | \stable-diffusion-webui\models\Stable-diffusion|
-|LoRA |.safetensors |\stable-diffusion-webui\models\Lora|
-|LyCORIS |.safetensors |\stable-diffusion-webui\models\LyCORIS (A1111 version < 1.5)
-| | |\stable-diffusion-webui\models\Lora (A1111 version >= 1.5) |
-|Textual Inversion | .safetensors or .pt or .bin | \stable-diffusion-webui\embeddings|
-|Upscaler |.pth |\stable-diffusion-webui\models\ESRGAN|
-|VAE | .safetensors | \stable-diffusion-webui\models\VAE|
-
-
+<table>
+    <thead>
+        <tr>
+            <th>Type</th>
+            <th>Extension</th>
+            <th>Placing Location</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Base Models</td>
+            <td>.ckpt or .safetensors</td>
+            <td>\stable-diffusion-webui\models\Stable-diffusion</td>
+        </tr>
+        <tr>
+            <td>LoRA</td>
+            <td>.safetensors</td>
+            <td>\stable-diffusion-webui\models\Lora</td>
+        </tr>
+        <tr>
+            <td rowspan=2>LyCORIS</td>
+            <td rowspan=2>.safetensors</td>
+            <td>\stable-diffusion-webui\models\LyCORIS (A1111 version < 1.5)</td>
+        </tr>
+        <tr>
+            <td>\stable-diffusion-webui\models\Lora (A1111 version >= 1.5)</td>
+        </tr>
+        <tr>
+            <td>Textual Inversion</td>
+            <td>.safetensors or .pt or .bin</td>
+            <td>\stable-diffusion-webui\embeddings</td>
+        </tr>
+        <tr>
+            <td>Upscaler</td>
+            <td>.pth</td>
+            <td>\stable-diffusion-webui\models\ESRGAN</td>
+        </tr>
+        <tr>
+            <td>VAE</td>
+            <td>.safetensors</td>
+            <td>\stable-diffusion-webui\models\VAE</td>
+        </tr>
+    </tbody>
+</table>
