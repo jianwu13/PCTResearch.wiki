@@ -429,4 +429,4 @@ If you change some environments and use the same directory, you should delete th
 ```
 stable-diffusion-webui\venv
 ```
-webui will make venv again.
+webui will create new venv again.
