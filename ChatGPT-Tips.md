@@ -1,6 +1,8 @@
 == Custom Instructions
+
 ![cat girl](images/00135-104118557.png)
-![ChatGPT.Custom.Instructions1](images/chatgpttips1.png)
+
+![ChatGPT_Custom_Instructions1](images/chatgpttips1.png)
 
 {{:screenshot_2023-09-03_010551.png?direct&400|}}
 {{:screenshot_2023-09-03_010603.png?direct&400|}}
