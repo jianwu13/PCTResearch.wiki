@@ -101,6 +101,11 @@
             <td>control_v11p_sd15s2_lineart_anime</td>
         </tr>
         <tr>
+            <td>Canny</td>
+            <td>Canny</td>
+            <td>control_v11p_sd15_canny</td>
+        </tr>
+        <tr>
             <td>Depth</td>
             <td>Depth</td>
             <td>control_v11f1p_sd15_depth</td>
