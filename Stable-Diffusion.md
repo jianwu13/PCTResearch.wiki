@@ -140,6 +140,8 @@ conda config --append channels nvidia
 maybe 11.8 is recommended
 
 [CUDA Toolkit 11.8 Downloads](https://developer.nvidia.com/cuda-11-8-0-download-archive)
+
+and execute following command
 ```
 (diffusion_env) E:\stable_diffusion\stablediffusion> conda install cudatoolkit
 ```
