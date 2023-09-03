@@ -60,7 +60,7 @@
     </tbody>
 </table>
 
-controlnet can install from [webui]->[extensions]->[install form URL]
+ControlNet can install from [webui]->[extensions]->[install form URL]
 
 https://github.com/Mikubill/sd-webui-controlnet.git
 
