@@ -425,7 +425,8 @@ set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:4
 <a name='webui.venv'/>
 
 #### venv folder
-If you change some environments and using same directory, you should delete <tt>venv</tt> folder completely.
+If you change some environments and use the same directory, you should delete the <tt>venv</tt> folder completely.
 ```
 stable-diffusion-webui\venv
 ```
+webui will make venv again.
