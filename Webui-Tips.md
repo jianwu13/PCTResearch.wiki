@@ -59,18 +59,81 @@
         </tr>
     </tbody>
 </table>
-ControlNet 1.1	旧 ControlNet	モデルファイル
-Instruct Pix2Pix	–	control_v11e_sd15_ip2p
-Shuffle	–	control_v11e_sd15_shuffle
-Tile	–	control_v11f1e_sd15_tile
-Inpaint	–	control_v11p_sd15_inpaint
-Lineart	–	control_v11p_sd15_lineart
-Lineart anime	–	control_v11p_sd15s2_lineart_anime
-Canny	Canny	control_v11p_sd15_canny
-Depth	Depth	control_v11f1p_sd15_depth
-Softedge	HED	control_v11p_sd15_softedge
-MLSD	MLSD	control_v11p_sd15_mlsd
-Normal	Normal	control_v11p_sd15_normalbae
-Openpose	Openpose	control_v11p_sd15_openpose
-Scribble	Scribble	control_v11p_sd15_scribble
-Segmentaion	Segmentaion	control_v11p_sd15_seg
+
+
+<table>
+    <thead>
+        <tr>
+            <th>ControlNet 1.1</th>
+            <th>ControlNet</th>
+            <th>model files</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Instruct Pix2Pix</td>
+            <td>-</td>
+            <td>control_v11e_sd15_ip2p</td>
+        </tr>
+        <tr>
+            <td>Shuffle</td>
+            <td>-</td>
+            <td>control_v11e_sd15_shuffle</td>
+        </tr>
+        <tr>
+            <td>Tile</td>
+            <td>-</td>
+            <td>control_v11f1e_sd15_tile</td>
+        </tr>
+        <tr>
+            <td>Inpaint</td>
+            <td>-</td>
+            <td>control_v11p_sd15_inpaint</td>
+        </tr>
+        <tr>
+            <td>Lineart	</td>
+            <td>-</td>
+            <td>control_v11p_sd15_lineart</td>
+        </tr>
+        <tr>
+            <td>Lineart anime</td>
+            <td>-</td>
+            <td>control_v11p_sd15s2_lineart_anime</td>
+        </tr>
+        <tr>
+            <td>Depth</td>
+            <td>Depth</td>
+            <td>control_v11f1p_sd15_depth</td>
+        </tr>
+        <tr>
+            <td>Softedge</td>
+            <td>HED</td>
+            <td>control_v11p_sd15_softedge</td>
+        </tr>
+        <tr>
+            <td>MLSD</td>
+            <td>MLSD</td>
+            <td>control_v11p_sd15_mlsd</td>
+        </tr>
+        <tr>
+            <td>Normal</td>
+            <td>Normal</td>
+            <td>control_v11p_sd15_normalbae</td>
+        </tr>
+        <tr>
+            <td>Openpose</td>
+            <td>Openpose</td>
+            <td>control_v11p_sd15_openpose</td>
+        </tr>
+        <tr>
+            <td>Scribble</td>
+            <td>Scribble</td>
+            <td>control_v11p_sd15_scribble</td>
+        </tr>
+        <tr>
+            <td>Segmentaion</td>
+            <td>Segmentaion</td>
+            <td>control_v11p_sd15_seg</td>
+        </tr>
+    </tbody>
+</table>
