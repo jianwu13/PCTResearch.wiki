@@ -47,5 +47,15 @@
             <td>.safetensors</td>
             <td>\stable-diffusion-webui\models\VAE</td>
         </tr>
+        <tr>
+            <td>ControlNet Models</td>
+            <td>.safetensors</td>
+            <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
+        </tr>
+        <tr>
+            <td>ControlNet Models https://huggingface.co/webui/ControlNet-modules-safetensors/tree/main/</td>
+            <td>.safetensors</td>
+            <td>\stable-diffusion-webui\models/ControlNet</td>
+        </tr>
     </tbody>
 </table>
