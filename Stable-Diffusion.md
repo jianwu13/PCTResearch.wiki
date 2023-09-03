@@ -1,7 +1,6 @@
 ## Stable Diffusion Version 2 - Run locally. Abandon if this doesn't work.
 
 1. <a href="#win11installation">Windows11 Installation</a>
-1. <a href="#webui">stable-diffusion-webui(AUTOMATIC1111)</a>
 
 <a name="win11installation" />
 
@@ -421,26 +420,4 @@ set PYTORCH_CUDA_ALLOC_CONF=garbage_collection_threshold:0.6,max_split_size_mb:4
 > So,set <tt>max_split_size_mb</tt> to a maximum integer value smaller than the minimum size of the video memory request when Out of Memory occurs.
 
 > That can ensure the feasibility of running large images while maximizing performance.
-
-2. <a href="#webui">stable-diffusion-webui(AUTOMATIC1111)</a>
-
-<a name="webui" />
-
-## stable-diffusion-webui(AUTOMATIC1111)
-
-1. <a href="#webui.folder">folder structure</a>
-
-<a name="webui.folder" />
-
-### folder structure
-Base Models | File Type: .ckpt or .safetensors | Save To: \stable-diffusion-webui\models\Stable-diffusion|
-
-|Type|Extension|Placing Location|
-|LoRA |.safetensors |\stable-diffusion-webui\models\Lora|
-|LyCORIS |.safetensors |\stable-diffusion-webui\models\LyCORIS (A1111 version < 1.5)
-| | |\stable-diffusion-webui\models\Lora (A1111 version >= 1.5) |
-|Textual Inversion | .safetensors or .pt or .bin | \stable-diffusion-webui\embeddings|
-|Upscaler |.pth |\stable-diffusion-webui\models\ESRGAN|
-|VAE | .safetensors | \stable-diffusion-webui\models\VAE|
-
 
