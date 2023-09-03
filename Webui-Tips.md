@@ -48,14 +48,29 @@
             <td>\stable-diffusion-webui\models\VAE</td>
         </tr>
         <tr>
-            <td>ControlNet Models</td>
-            <td>.safetensors</td>
-            <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
-        </tr>
-        <tr>
             <td>ControlNet Models https://huggingface.co/webui/ControlNet-modules-safetensors/tree/main/</td>
             <td>.safetensors</td>
             <td>\stable-diffusion-webui\models/ControlNet</td>
         </tr>
+        <tr>
+            <td>[ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)</td>
+            <td>.pth</td>
+            <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
+        </tr>
     </tbody>
 </table>
+ControlNet 1.1	旧 ControlNet	モデルファイル
+Instruct Pix2Pix	–	control_v11e_sd15_ip2p
+Shuffle	–	control_v11e_sd15_shuffle
+Tile	–	control_v11f1e_sd15_tile
+Inpaint	–	control_v11p_sd15_inpaint
+Lineart	–	control_v11p_sd15_lineart
+Lineart anime	–	control_v11p_sd15s2_lineart_anime
+Canny	Canny	control_v11p_sd15_canny
+Depth	Depth	control_v11f1p_sd15_depth
+Softedge	HED	control_v11p_sd15_softedge
+MLSD	MLSD	control_v11p_sd15_mlsd
+Normal	Normal	control_v11p_sd15_normalbae
+Openpose	Openpose	control_v11p_sd15_openpose
+Scribble	Scribble	control_v11p_sd15_scribble
+Segmentaion	Segmentaion	control_v11p_sd15_seg
