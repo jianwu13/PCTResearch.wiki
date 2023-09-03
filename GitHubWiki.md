@@ -163,6 +163,12 @@ The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
 ## Organizing information with tables
 Cells can vary in width and do not need to be perfectly aligned within columns. There must be at least three hyphens in each column of the header row.
+```
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+```
 | Command | Description |
 | --- | --- |
 | git status | List all new or modified files |
@@ -170,17 +176,36 @@ Cells can vary in width and do not need to be perfectly aligned within columns. 
 
 ## Formatting content within your table
 You can use formatting such as links, inline code blocks, and text styling within your table:
+```
+| Command | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+```
 | Command | Description |
 | --- | --- |
 | `git status` | List all *new or modified* files |
 | `git diff` | Show file differences that **haven't been** staged |
 
 You can align text to the left, right, or center of a column by including colons : to the left, right, or on both sides of the hyphens within the header row.
+```
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+```
 | Left-aligned | Center-aligned | Right-aligned |
 | :---         |     :---:      |          ---: |
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
 
+To include a pipe | as content within your cell, use a \ before the pipe:
+```
+| Name     | Character |
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
+```
 To include a pipe | as content within your cell, use a \ before the pipe:
 | Name     | Character |
 | ---      | ---       |
