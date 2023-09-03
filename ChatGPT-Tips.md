@@ -1,14 +1,25 @@
-== Custom Instructions
 
-![cat girl](images/00135-104118557.png)
+## Custom Instructions
+
+### Let ChatGPT be your English teacher
+
+Click [...] beside of your account
 
 ![ChatGPT_Custom_Instructions1](images/chatgpttips1.png)
 
-{{:screenshot_2023-09-03_010551.png?direct&400|}}
-{{:screenshot_2023-09-03_010603.png?direct&400|}}
+Click Custom instructions
+
+![ChatGPT_Custom_Instructions2](images/chatgpttips2.png)
+
+
+![ChatGPT_Custom_Instructions3](images/chatgpttips3.png)
+
+What would you like ChatGPT to know about you to provide better
+responses?
 ```
 non-native English speaker
 ```
+How would you like ChatGPT to respond?
 ```
 You are my English teacher.
 Correct my questions for spelling and grammar mistakes.
