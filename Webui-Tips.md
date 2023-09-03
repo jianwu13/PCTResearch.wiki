@@ -60,6 +60,15 @@
     </tbody>
 </table>
 
+controlnet can install from [webui]->[extensions]->[install form URL]
+
+https://github.com/Mikubill/sd-webui-controlnet.git
+
+ControlNet-v1-1 is updated from [webui]->[extensions]->[installed]->[Check for update]
+
+Check [txt2img]or[img2img]->[ControlNet v1.1.XXX]
+
+if it says ControlNet v1.1.XXX then updated.
 
 <table>
     <thead>
