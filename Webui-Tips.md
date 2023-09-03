@@ -33,7 +33,7 @@
             <td>\stable-diffusion-webui\models\Lora (A1111 version >= 1.5)</td>
         </tr>
         <tr>
-            <td>Textual Inversion(Easy Negative,Bad Prompts v2)</td>
+            <td>Textual Inversion(Easy Negative,Bad Prompts v2,charturnerv2)</td>
             <td>.safetensors or .pt or .bin</td>
             <td>\stable-diffusion-webui\embeddings</td>
         </tr>
