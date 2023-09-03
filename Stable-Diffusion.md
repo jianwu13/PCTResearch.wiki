@@ -41,7 +41,7 @@ Because there are many sites with installation instructions for these.
 
 <a name='python3.10.6'/>
 
-#### python3.10.6
+#### python3.10.6 (3.10.0, 3.11.4 has also been confirmed to work)
 [https://www.python.org/](https://www.python.org/)
 > [!WARNING]
 > python3.10.6 was recommended,but 
