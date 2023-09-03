@@ -153,7 +153,7 @@ There are two method.
 
 Both methods are straightforward and can be done.
 
-pytorch.org says Anaconda is our recommended package manager since it installs all dependencies.
+[pytorch.org](https://pytorch.org/get-started/locally/) says Anaconda is our recommended package manager since it installs all dependencies.
 
 But we choice pip install.
 
