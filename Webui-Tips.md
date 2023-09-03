@@ -66,7 +66,7 @@ https://github.com/Mikubill/sd-webui-controlnet.git
 
 ControlNet-v1-1 is updated from [webui]->[extensions]->[installed]->[Check for update]
 
-Check [txt2img]or[img2img]->[ControlNet v1.1.XXX]
+Check [txt2img]or[img2img]->[<tt>ControlNet v1.1.XXX</tt>]
 
 if it says ControlNet v1.1.XXX then updated.
 
