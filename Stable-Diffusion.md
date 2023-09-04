@@ -437,12 +437,11 @@ webui will create new venv again.
 #### Locate files in the right places
 <tt>.ckpt</tt>, <tt>.safetensors</tt>, <tt>.pt</tt>, <tt>.bin</tt>, <tt>.pth</tt> 
 
-There are many  types of extension files corresponding to webui.
+There are many types of extension files that correspond to webui.
 
 You must place these files in the correct locations.
 
-Otherwise, it ccauses many warnings or even errors.
+Otherwise, it will cause many warnings or even errors.
 
-Reffer 
-[Webui-Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips)
+See [Webui-Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips#webui.folder)
 
