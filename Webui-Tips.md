@@ -57,6 +57,11 @@
             <td>.pth</td>
             <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
         </tr>
+        <tr>
+            <td>[Adetailer](https://github.com/Bing-su/adetailer)</td>
+            <td>.pt</td>
+            <td>\stable-diffusion-webui\models\adetailer</td>
+        </tr>
     </tbody>
 </table>
 
