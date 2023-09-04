@@ -1,7 +1,7 @@
 ## stable-diffusion-webui(AUTOMATIC1111)
 
 1. <a href="#webui.folder">folder structure</a>
-    1. <a href="#controlnet">ControlNet</a>
+1. <a href="#controlnet">ControlNet</a>
 
 <a name="webui.folder" />
 
