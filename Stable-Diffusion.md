@@ -25,6 +25,7 @@
 1. <a href="#trouble.shooting">Trouble shooting</a>
     1. <a href="#out.of.memory"><tt>Out of memory</tt></a>
     1. <a href="#webui.venv"><tt>venv folder</tt></a>
+    1. <a href="#Locate.files"><tt>Locate files in the right places</tt></a>
 
 <a name='prerequisites'/>
 
@@ -430,3 +431,18 @@ If you change some environments and use the same directory, you should delete th
 stable-diffusion-webui\venv
 ```
 webui will create new venv again.
+
+<a name='Locate.files'/>
+
+#### Locate files in the right places
+<tt>.ckpt</tt>, <tt>.safetensors</tt>, <tt>.pt</tt>, <tt>.bin</tt>, <tt>.pth</tt> 
+
+There are many  types of extension files corresponding to webui.
+
+You must place these files in the correct locations.
+
+Otherwise, it ccauses many warnings or even errors.
+
+Reffer 
+[Webui-Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips)
+https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips
