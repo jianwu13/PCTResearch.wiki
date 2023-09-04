@@ -48,17 +48,17 @@
             <td>\stable-diffusion-webui\models\VAE</td>
         </tr>
         <tr>
-            <td>ControlNet Models https://huggingface.co/webui/ControlNet-modules-safetensors/tree/main/</td>
+            <td><a href="https://huggingface.co/webui/ControlNet-modules-safetensors/tree/main">ControlNet Models</a></td>
             <td>.safetensors</td>
             <td>\stable-diffusion-webui\models/ControlNet</td>
         </tr>
         <tr>
-            <td>[ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)</td>
+            <td><a href="https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main">ControlNet-v1-1</a></td>
             <td>.pth</td>
             <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
         </tr>
         <tr>
-            <td>[Adetailer](https://github.com/Bing-su/adetailer)</td>
+            <td><a href="https://github.com/Bing-su/adetailer">Adetailer</a></td>
             <td>.pt</td>
             <td>\stable-diffusion-webui\models\adetailer</td>
         </tr>
