@@ -2,6 +2,7 @@
 
 1. <a href="#webui.folder">folder structure</a>
 1. <a href="#controlnet">ControlNet</a>
+1. <a href="#Adetailer">Adetailer</a>
 
 <a name="webui.folder" />
 
@@ -161,3 +162,40 @@ if it says ControlNet v1.1.XXX then updated.
         </tr>
     </tbody>
 </table>
+
+<a name="Adetailer" />
+
+### Adetailer
+<tt>increse model tabs</tt>
+
+stable-diffusion-webui\extensions\adetailer\scripts
+
+!adetailer.py
+
+```
+@@ -117,7 +117,10 @@ class AfterDetailerScript(scripts.Script):
+         return scripts.AlwaysVisible
+
+     def ui(self, is_img2img):
+-        num_models = opts.data.get("ad_max_models", 2)
++# mod start kan 2023/0904
++#        num_models = opts.data.get("ad_max_models", 2)
++        num_models = opts.data.get("ad_max_models", 3)
++# mod end kan 2023/0904
+         ad_model_list = list(model_mapping.keys())
+         sampler_names = [sampler.name for sampler in all_samplers]
+         webui_info = WebuiInfo(
+@@ -673,7 +676,10 @@ def on_ui_settings():
+     shared.opts.add_option(
+         "ad_max_models",
+         shared.OptionInfo(
+-            default=2,
++# mod start kan 2023/09/04
++#            default=2,
++            default=3,
++# mod end kan 2023/09/04
+             label="Max models",
+             component=gr.Slider,
+             component_args={"minimum": 1, "maximum": 10, "step": 1},
+```
+
