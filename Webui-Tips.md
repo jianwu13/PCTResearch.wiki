@@ -166,7 +166,7 @@ if it says ControlNet v1.1.XXX then updated.
 <a name="Adetailer" />
 
 ### Adetailer
-<tt>increse model tabs</tt>
+1.<tt>increse model tabs</tt>
 
 stable-diffusion-webui\extensions\adetailer\scripts
 
