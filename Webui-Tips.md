@@ -16,7 +16,7 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Argume
 <a name="styles.csv" />
 
 ### Filename and location to use for styles
-stable-diffusion-webui\styles.csv
+<tt>stable-diffusion-webui\styles.csv</tt>
 
 You can chage this filename with COMMANDLINE_ARGS in webui_user.bat
 ```
