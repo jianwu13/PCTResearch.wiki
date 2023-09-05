@@ -7,7 +7,7 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Argume
 1. <a href="#webui.folder">folder structure</a>
 1. <a href="#controlnet">ControlNet</a>
     1. <a href="#controlnet.difference"><tt>Deffernce between ControlNet and ControlNet 1.1</tt></a>
-    1. <a href="#single.image"><tt>Single Image tag</tt></a>
+    1. <a href="#single.image.tab"><tt>Single Image tag</tt></a>
 1. <a href="#Adetailer">Adetailer</a>
 
 <a name="webui.command.line.arguments" />
