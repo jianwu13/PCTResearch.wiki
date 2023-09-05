@@ -196,7 +196,9 @@ if it says ControlNet v1.1.XXX then updated.
         </tr>
     </tbody>
 </table>
+
 <!--
+
 <a name="single.image.tab" />
 
 #### Single Image tag
@@ -216,7 +218,8 @@ gradio                    3.42.0                   pypi_0    pypi
 gradio-client             0.5.0                    pypi_0    pypi
 ```
 ![Single Image tab](images/SingleImageTab.png)
--->
+
+--->
 
 <a name="Adetailer" />
 
