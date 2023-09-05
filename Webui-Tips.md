@@ -60,7 +60,7 @@
             <td>\stable-diffusion-webui\extensions\sd-webui-controlnet\models</td>
         </tr>
         <tr>
-            <td><a href="https://github.com/Bing-su/adetailer">Adetailer</a> (**You DON'T need to download any model from huggingface,now.)</td>
+            <td><a href="https://github.com/Bing-su/adetailer">Adetailer</a> (**You DON'T need to download any model from huggingface,now.except additional model like <a href="https://github.com/ultralytics/ultralytics">ultralytics</a>( yolo model)</td>
             <td>.pt</td>
             <td>\stable-diffusion-webui\models\adetailer</td>
         </tr>
