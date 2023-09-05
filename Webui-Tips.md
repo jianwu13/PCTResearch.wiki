@@ -6,8 +6,8 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Argume
 1. <a href="#styles.csv">Filename and location to use for styles</a>
 1. <a href="#webui.folder">folder structure</a>
 1. <a href="#controlnet">ControlNet</a>
-    1. <a href="#git"><tt>Deffernce between ControlNet and ControlNet 1.1</tt></a>
-    1. <a href="#git"><tt>Single Image tag</tt></a>
+    1. <a href="#controlnet.difference"><tt>Deffernce between ControlNet and ControlNet 1.1</tt></a>
+    1. <a href="#single.image"><tt>Single Image tag</tt></a>
 1. <a href="#Adetailer">Adetailer</a>
 
 <a name="webui.command.line.arguments" />
@@ -97,9 +97,11 @@ call webui.bat
 
 <a name="controlnet" />
 
-#### Deffernce between ControlNet and ControlNet 1.1
+### ControlNet
 
 <a name="controlnet.difference" />
+
+#### Deffernce between ControlNet and ControlNet 1.1
 
     1. <a href="#controlnet.difference"><tt>Difference between ControlNet and ControlNet 1.1</tt></a>
 
