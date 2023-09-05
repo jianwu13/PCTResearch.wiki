@@ -18,9 +18,17 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Argume
 ### Filename and location to use for styles
 stable-diffusion-webui\styles.csv
 
-You can chage this filename with command argument
+You can chage this filename with COMMANDLINE_ARGS in webui_user.bat
 ```
-webui_user.bat --styles-file newstyles.csv
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set XFORMERS_PACKAGE=xformers==0.0.20
+set COMMANDLINE_ARGS=--xformers --styles-file styles2.csv
+
+call webui.bat
 ```
 <a name="webui.folder" />
 
