@@ -3,6 +3,7 @@
 https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings#all-command-line-arguments
 
 1. <a href="#webui.command.line.arguments">All command line arguments</a>
+1. <a href="#styles.csv">Filename and location to use for styles</a>
 1. <a href="#webui.folder">folder structure</a>
 1. <a href="#controlnet">ControlNet</a>
 1. <a href="#Adetailer">Adetailer</a>
@@ -12,6 +13,15 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Argume
 ### All command line arguments
 [All command line arguments](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings#all-command-line-arguments)
 
+<a name="styles.csv" />
+
+### Filename and location to use for styles
+stable-diffusion-webui\styles.csv
+
+You can chage this filename with command argument
+```
+webui_user.bat --styles-file newstyles.csv
+```
 <a name="webui.folder" />
 
 ### folder structure
