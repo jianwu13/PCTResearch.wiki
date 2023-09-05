@@ -215,7 +215,7 @@ conda list |findstr gradio
 gradio                    3.42.0                   pypi_0    pypi
 gradio-client             0.5.0                    pypi_0    pypi
 ```
-![Single Image tab](images/singleimagetab.png)
+![Single Image tab](images/SingleImageTab.png)
 
 <a name="Adetailer" />
 
