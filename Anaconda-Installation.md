@@ -23,7 +23,7 @@
 
     ![anaconda_install_05](images/anaconda05.png)
 
-1. Select [ <tt>Create start menu shortcuts(supported packeges only).</tt> ] and [ <tt>Register Anaconda3 as my default Python 3.11</tt> ]. Click [ <tt>I Afgee</tt> ]
+1. Select [ <tt>Create start menu shortcuts(supported packeges only).</tt> ] and [ <tt>Register Anaconda3 as my default Python 3.11</tt> ]. Click [ <tt>Install</tt> ]
 
     ![anaconda_install_06](images/anaconda06.png)
 
