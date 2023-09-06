@@ -66,11 +66,17 @@
 
     ![git_install_16](images/git_install_16.png)
 
-1. Open <tt>Command Prompt</tt>. Check git installation and git config.
+1. Open <tt>Command Prompt</tt>. Check git installation
     ```
     C:\Users\kan>git --version
     git version 2.42.0.windows.2
-
+    ```
+1. Set user.name and user.email with git config
+    ```
+    C:\Users\kan>git config --global user.name  "JianWu_win10"
+    C:\Users\kan>git config --global user.email  "JianWu013@ybb.ne.jp"
+    ```
+    ```
     C:\Users\kan>git config --list
     diff.astextplain.textconv=astextplain
     filter.lfs.clean=git-lfs clean -- %f
@@ -81,8 +87,4 @@
     credential.helper=manager
     ```
 
-    If you forgot to input user
-
-    C:\Users\kan>git config --global user.name  "JianWu_win10"
-    C:\Users\kan>git config --global user.email  "JianWu013@ybb.ne.jp"
 
