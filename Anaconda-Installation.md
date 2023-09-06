@@ -39,3 +39,16 @@
 
     ![anaconda_install_09](images/anaconda09.png)
 
+1. Check Installation. Open the Anaconda Prompt
+
+    ![anaconda_install_10](images/anaconda010.png)
+    ![anaconda_install_11](images/anaconda011.png)
+    
+    ````
+    (base) C:\Users\kan>conda --version
+    conda 23.7.3
+    (base) C:\Users\kan>python --version
+    Python 3.11.4
+    ````
+> [!NOTE]
+> We will then create Python 3.10.6 environment afterward.
