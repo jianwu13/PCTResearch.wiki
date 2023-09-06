@@ -42,6 +42,7 @@
 1. Check Installation. Open the Anaconda Prompt
 
     ![anaconda_install_10](images/anaconda10.png)
+    or
     ![anaconda_install_11](images/anaconda11.png)
     
     ````
