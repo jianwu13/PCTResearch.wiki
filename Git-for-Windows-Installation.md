@@ -22,11 +22,11 @@
 
     ![git_install_04](images/git_install_04.png)
 
-1. Click Next.
+1. Select your preferred text editor. Click Next.
 
     ![git_install_05](images/git_install_05.png)
 
-1. Select your preferred text editor. Click Next.
+1. Select [Use Git from the Windows Command Prompt]. Click Next.
 
     ![git_install_06](images/git_install_06.png)
 
