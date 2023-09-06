@@ -3,9 +3,9 @@
       * [Stable Diffusion Installation](https://github.com/jianwu13/PCTResearch/wiki/Stable-Diffusion)
       * [Webui Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips)
       * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
-      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
-      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
-      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
+      * [Git for Windows Installation](https://github.com/jianwu13/PCTResearch/wiki/Git-for-Windows-Installation)
+      * [TortoiseGit Installation](https://github.com/jianwu13/PCTResearch/wiki/TortoiseGit-Installation)
+      * [Python Installation](https://github.com/jianwu13/PCTResearch/wiki/Python-Installation)
    - Ubuntu
 
    - [GitHub Wiki](https://github.com/jianwu13/PCTResearch/wiki/GitHubWiki)
