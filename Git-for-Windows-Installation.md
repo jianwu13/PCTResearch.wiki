@@ -1,68 +1,68 @@
 ## Git for Windows Installation
 
-1. Download installer from <a href="https://gitforwindows.org">gitforwindows.org</a>
+1. Download installer from <a href="https://gitforwindows.org"><tt>gitforwindows.org</tt></a>
 
-1. Execec Installer. Click Next.
+1. Execec Installer. <tt>Click Next</tt>.
 
     ![git_install_01](images/git_install_01.png)
 
-1. Click Next.
+1. Click <tt>Next</tt>.
 
     ![git_install_02](images/git_install_02.png)
 
-1. Select more components, If you want. Click Next.
+1. Select more components, If you want. Click <tt>Next</tt>.
 
     ![git_install_03](images/git_install_03.png)
 
-1. Click Next.
+1. Click <tt>Next</tt>.
 
     ![git_install_04](images/git_install_04.png)
 
-1. Select your preferred text editor. Click Next.
+1. Select your <tt>preferred text editor</tt>. Click <tt>Next</tt>.
 
     ![git_install_05](images/git_install_05.png)
 
-1. Select [ Let Git decide ]. Click Next.
+1. Select [ <tt>Let Git decide</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_06](images/git_install_06.png)
 
-1. Select [ Git from the command line and also from 3rd-party software ]. Click Next.
+1. Select [ <tt>Git from the command line and also from 3rd-party software</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_07](images/git_install_07.png)
 
-1. Select [ Use buhdled OpenSSH ]. Click Next.
+1. Select [ <tt>Use buhdled OpenSSH</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_08](images/git_install_08.png)
 
-1. Select [ Use the OpenSSL library ]. Click Next.
+1. Select [ Use the OpenSSL library ]. Click <tt>Next</tt>.
 
     ![git_install_09](images/git_install_09.png)
 
-1. Select [ Checkout as-is, commit as-is ]. Click Next.
+1. Select [ <tt>Checkout as-is, commit as-is</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_10](images/git_install_10.png)
 
-1. Select the one you prefer. Click Next.
+1. Select the one you prefer. Click <tt>Next</tt>.
 
     ![git_install_11](images/git_install_11.png)
 
-1. Select [ Default(fast-forward or merge) ]. Click Next.
+1. Select [ Default(fast-forward or merge) ]. Click <tt>Next</tt>.
 
     ![git_install_12](images/git_install_12.png)
 
-1. Select [ Git Credential Manager ]. Click Next.
+1. Select [ <tt>Git Credential Manager</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_13](images/git_install_13.png)
 
-1. Select Both. Click Next.
+1. Select <tt>Both</tt>. Click <tt>Next</tt>.
 
     ![git_install_14](images/git_install_14.png)
 
-1. Click Install.
+1. Click <tt>Install</tt>.
 
     ![git_install_15](images/git_install_15.png)
 
-1. Click Finish.
+1. Click <tt>Finish</tt>.
 
     ![git_install_16](images/git_install_16.png)
 
