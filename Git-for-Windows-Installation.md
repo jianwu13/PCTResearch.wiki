@@ -6,8 +6,67 @@
 -->
 1. Download installer from <a href="https://gitforwindows.org">gitforwindows.org</a>
 
-2. Execec Installer
+1. Execec Installer
 
     ![git_install_01](images/git_install_01.png)
 
-3. Execec Installer
+1. aaa
+
+    ![git_install_02](images/git_install_02.png)
+
+1. aaa
+
+    ![git_install_03](images/git_install_03.png)
+
+1. aaa
+
+    ![git_install_04](images/git_install_04.png)
+
+1. aaa
+
+    ![git_install_05](images/git_install_05.png)
+
+1. aaa
+
+    ![git_install_06](images/git_install_06.png)
+
+1. aaa
+
+    ![git_install_07](images/git_install_07.png)
+
+1. aaa
+
+    ![git_install_08](images/git_install_08.png)
+
+1. aaa
+
+    ![git_install_09](images/git_install_09.png)
+
+1. aaa
+
+    ![git_install_10](images/git_install_10.png)
+
+1. aaa
+
+    ![git_install_11](images/git_install_11.png)
+
+1. aaa
+
+    ![git_install_12](images/git_install_12.png)
+
+1. aaa
+
+    ![git_install_13](images/git_install_13.png)
+
+1. aaa
+
+    ![git_install_14](images/git_install_14.png)
+
+1. aaa
+
+    ![git_install_15](images/git_install_15.png)
+
+1. aaa
+
+    ![git_install_16](images/git_install_16.png)
+
