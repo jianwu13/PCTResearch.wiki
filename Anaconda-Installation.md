@@ -41,8 +41,8 @@
 
 1. Check Installation. Open the Anaconda Prompt
 
-    ![anaconda_install_10](images/anaconda010.png)
-    ![anaconda_install_11](images/anaconda011.png)
+    ![anaconda_install_10](images/anaconda10.png)
+    ![anaconda_install_11](images/anaconda11.png)
     
     ````
     (base) C:\Users\kan>conda --version
