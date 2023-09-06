@@ -66,3 +66,29 @@
 
     ![git_install_16](images/git_install_16.png)
 
+1. Open 
+
+
+C:\Users\kan>git config --global [user.name](http://user.name/) "JianWu_win10"
+
+C:\Users\kan>git config --global [user.email](http://user.email/) "[JianWu013@ybb.ne.jp](mailto:JianWu013@ybb.ne.jp)"
+
+C:\Users\kan>git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=openssl
+http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+core.autocrlf=false
+core.fscache=true
+core.symlinks=true
+core.editor=notepad
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+user.name=JianWu_win10
+[user.email=JianWu013@ybb.ne.jp](http://user.email%3DJianWu013@ybb.ne.jp/)
+credential.helper=manager
