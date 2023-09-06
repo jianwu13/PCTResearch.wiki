@@ -10,11 +10,11 @@
 
     ![python_install_02](images/python02.png)
 
-1. Run Executable Installer. ...
+1. Run Executable Installer. select [ Install launcher for all users(recommended) ] and [ Add Python 3.10 to PATH ] Click [ Install Now ]
     ![python_install_03](images/python03.png)
 
-1. aaa
+1. Click [ Disavle path length limit ]
     ![python_install_04](images/python04.png)
 
-1. aaa
+1. Click Close.
     ![python_install_05](images/python05.png)
