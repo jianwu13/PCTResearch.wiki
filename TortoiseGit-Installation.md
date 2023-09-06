@@ -5,6 +5,7 @@
 1. Click Next.
 
     ![git_install_01](images/tortoise01.png)
+    ![git_install_01](images/github17.png)
 
 1. Click Next.
 
