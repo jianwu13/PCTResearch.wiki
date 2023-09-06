@@ -80,7 +80,7 @@ Because there are many sites with installation instructions for these.
 
 ### Make conda environment for stable diffusion
 > [!IMPORTANT]
-> to activate conda environment need to use command prompt not powershell.
+> to activate conda environment need to use Anaconda prompt.
 
 Here we use environment name 'diffusion_env'.
 ```
