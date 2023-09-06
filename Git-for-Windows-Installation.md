@@ -18,15 +18,15 @@
 
     ![git_install_03](images/git_install_03.png)
 
-1. aaa
+1. Click Next.
 
     ![git_install_04](images/git_install_04.png)
 
-1. aaa
+1. Click Next.
 
     ![git_install_05](images/git_install_05.png)
 
-1. aaa
+1. Select your preferred text editor. Click Next.
 
     ![git_install_06](images/git_install_06.png)
 
