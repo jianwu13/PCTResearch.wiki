@@ -31,3 +31,11 @@
 
     ![anaconda_install_07](images/anaconda07.png)
 
+1. Click [ <tt>Next</tt> ]
+
+    ![anaconda_install_08](images/anaconda08.png)
+
+1. Click [ <tt>Finish</tt> ]
+
+    ![anaconda_install_09](images/anaconda09.png)
+
