@@ -74,7 +74,7 @@
 1. Set user.name and user.email with git config
     ```
     C:\Users\kan>git config --global user.name  "YourName"
-    C:\Users\kan>git config --global user.email  "Your@email.com"
+    C:\Users\kan>git config --global user.email  "Your@email.address"
     ```
     ```
     C:\Users\kan>git config --list
