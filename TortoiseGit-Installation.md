@@ -49,6 +49,6 @@
 
     ![git_install_12](images/tortoise12.png)
 
-1. Click Next.
+1. Click Finish.
 
     ![git_install_13](images/tortoise13.png)
