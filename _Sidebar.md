@@ -6,6 +6,7 @@
       * [Git for Windows Installation](https://github.com/jianwu13/PCTResearch/wiki/Git-for-Windows-Installation)
       * [TortoiseGit Installation](https://github.com/jianwu13/PCTResearch/wiki/TortoiseGit-Installation)
       * [Python Installation](https://github.com/jianwu13/PCTResearch/wiki/Python-Installation)
+      * [Anaconda Installation](https://github.com/jianwu13/PCTResearch/wiki/Anaconda-Installation)
    - Ubuntu
 
    - [GitHub Wiki](https://github.com/jianwu13/PCTResearch/wiki/GitHubWiki)
