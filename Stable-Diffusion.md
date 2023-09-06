@@ -39,9 +39,10 @@ Because there are many sites with installation instructions for these.
 #### git
 [Git for Windows](https://gitforwindows.org/)
 
+[TortoiseGit](https://tortoisegit.org/download/)\(optional)
+
 <a href="https://github.com/jianwu13/PCTResearch/wiki/Git-for-Windows-Installation">Git for Windows Installation</a>
 
-[TortoiseGit](https://tortoisegit.org/download/)\(optional)
 
 <a href="https://github.com/jianwu13/PCTResearch/wiki/TortoiseGit-Installation">TortoiseGit Installation</a>
 
