@@ -11,7 +11,8 @@
 <!--
 In a personal computing environment, it is inevitable that some of the many services will fail. PCTResearch is a library that helps you enable these distributed services through expert research and improve the overall resiliency of your personal systems.
 -->
-In a personal computing environment, it is inevitable that some of the many services will fail. PCTResearch is a library that assists you in ensuring the reliability of these distributed services through expert research, thereby enhancing the overall resilience of your personal systems.
+In a personal computing environment, it is inevitable that some of the many services will fail. 
+PCTResearch is a library that helps you enable these distributed services through expert research and improve the overall capability and resiliency of your personal systems.
 
 ## History of PCTResearch
 
@@ -26,6 +27,7 @@ The following links provide more context around PCTResearch and the challenges t
 ## What Is PCTResearch For?
 
 PCTResearch is designed to do the following:
+* Boosting Personal System Capability and Resilience
 * Stop failures in a personal computer system. 
 * Improve efficiency in a personal computer system.
 
