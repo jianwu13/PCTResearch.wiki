@@ -26,11 +26,11 @@
 
     ![git_install_05](images/git_install_05.png)
 
-1. Select [Use Git from the Windows Command Prompt]. Click Next.
+1. Select [Let git decide]. Click Next.
 
     ![git_install_06](images/git_install_06.png)
 
-1. aaa
+1. Select [Use Git from the Windows Command Prompt]. Click Next.
 
     ![git_install_07](images/git_install_07.png)
 
