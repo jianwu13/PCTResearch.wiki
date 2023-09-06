@@ -1,9 +1,10 @@
 ## Python 3.10.6 Installation
 
 1. Download Python 3.10.6 Executable Installer.
-From https://www.python.org/downloads/
 
-Download Python 3.10.6 Executable Installer.
+    From https://www.python.org/downloads/
+
+    Download Python 3.10.6 Executable Installer.
 
     ![python_install_01](images/python01.png)
 
