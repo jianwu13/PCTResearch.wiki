@@ -46,7 +46,7 @@
 
     ![git_install_11](images/git_install_11.png)
 
-1. Select [ Default(fast-forward or merge) ]. Click <tt>Next</tt>.
+1. Select [ <tt>Default(fast-forward or merge)</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_12](images/git_install_12.png)
 
