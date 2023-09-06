@@ -30,11 +30,11 @@
 
     ![git_install_07](images/git_install_07.png)
 
-1. Select [ <tt>Use buhdled OpenSSH</tt> ]. Click <tt>Next</tt>.
+1. Select [ <tt>Use bundled OpenSSH</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_08](images/git_install_08.png)
 
-1. Select [ Use the OpenSSL library ]. Click <tt>Next</tt>.
+1. Select [ <tt>Use the OpenSSL library</tt> ]. Click <tt>Next</tt>.
 
     ![git_install_09](images/git_install_09.png)
 
