@@ -1,8 +1,14 @@
 * [Home](https://github.com/jianwu13/PCTResearch/wiki)
-* [Stable Diffusion Installation](https://github.com/jianwu13/PCTResearch/wiki/Stable-Diffusion)
-* [Webui Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips)
-* [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
-* [GitHub Wiki](https://github.com/jianwu13/PCTResearch/wiki/GitHubWiki)
+   - Windows
+      * [Stable Diffusion Installation](https://github.com/jianwu13/PCTResearch/wiki/Stable-Diffusion)
+      * [Webui Tips](https://github.com/jianwu13/PCTResearch/wiki/Webui-Tips)
+      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
+      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
+      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
+      * [ChatGPT Tips](https://github.com/jianwu13/PCTResearch/wiki/ChatGPT-Tips)
+   - Ubuntu
+
+   - [GitHub Wiki](https://github.com/jianwu13/PCTResearch/wiki/GitHubWiki)
 <!---
 * [How it Works](https://github.com/jianwu13/PCTResearch/wiki/How-it-Works)
 * [How To Use](https://github.com/jianwu13/PCTResearch/wiki/How-To-Use)
