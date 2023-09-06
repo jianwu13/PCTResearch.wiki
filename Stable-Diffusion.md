@@ -74,6 +74,8 @@ Because there are many sites with installation instructions for these.
 #### Anaconda3
 [Anaconda](https://www.anaconda.com/download)
 
+<a href="https://github.com/jianwu13/PCTResearch/wiki/Anaconda-Installation">Anaconda Installation</a>
+
 <a name='make.conda.env'/>
 
 ### Make conda environment for stable diffusion
