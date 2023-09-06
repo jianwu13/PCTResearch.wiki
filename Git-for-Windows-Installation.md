@@ -14,7 +14,7 @@
 
     ![git_install_02](images/git_install_02.png)
 
-1. Click Next.
+1. Select more components, If you want. Click Next.
 
     ![git_install_03](images/git_install_03.png)
 
