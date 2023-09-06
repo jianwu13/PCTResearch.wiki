@@ -73,8 +73,8 @@
     ```
 1. Set user.name and user.email with git config
     ```
-    C:\Users\kan>git config --global user.name  "JianWu_win10"
-    C:\Users\kan>git config --global user.email  "JianWu013@ybb.ne.jp"
+    C:\Users\kan>git config --global user.name  "YourName"
+    C:\Users\kan>git config --global user.email  "Your@email.com"
     ```
     ```
     C:\Users\kan>git config --list
@@ -82,8 +82,8 @@
     filter.lfs.clean=git-lfs clean -- %f
     ...
     ...
-    user.name=JianWu_win10
-    user.email=JianWu013@ybb.ne.jp
+    user.name=YourName
+    user.email=Your@email.com
     credential.helper=manager
     ```
 
