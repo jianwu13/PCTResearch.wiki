@@ -63,8 +63,8 @@ Because there are many sites with installation instructions for these.
 #### python3.10.6 (3.10.0, 3.11.4 has also been confirmed to work)
 [python.org](https://www.python.org/)
 > [!WARNING]
-> python3.10.6 was recommended,but 
-> 2023/09/03 Operation has been confirmed in python3.11.4
+> python3.10.6 was recommended,
+> nevertheless 2023/09/03 Operation has been confirmed in python3.11.4
 
 <a href="https://github.com/jianwu13/PCTResearch/wiki/Python-Installation">Python Installation</a>
 
