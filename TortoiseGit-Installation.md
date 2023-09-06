@@ -40,10 +40,6 @@
 
 1. Execec Installer. Click Next.
 
-    ![git_install_10](images/tortoise10.png)
-
-1. Execec Installer. Click Next.
-
     ![git_install_11](images/tortoise11.png)
 
 
