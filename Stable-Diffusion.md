@@ -80,7 +80,7 @@ Because there are many sites with installation instructions for these.
 
 ### Make conda environment for stable diffusion
 > [!IMPORTANT]
-> to activate conda environment need to use Anaconda prompt.
+> to activate conda environment, you must use <tt>Anaconda Prompt</tt>.
 
 Here we use environment name 'diffusion_env'.
 ```
