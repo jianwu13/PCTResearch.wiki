@@ -2,7 +2,7 @@
 
 1. Download installer from <a href="https://gitforwindows.org"><tt>gitforwindows.org</tt></a>
 
-1. Execec Installer. <tt>Click Next</tt>.
+1. Execec Installer. Click <tt>Next</tt>.
 
     ![git_install_01](images/git_install_01.png)
 
