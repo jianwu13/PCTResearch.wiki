@@ -37,14 +37,26 @@ Because there are many sites with installation instructions for these.
 <a name='git'/>
 
 #### git
-[Git for Windows](https://gitforwindows.org/)
-
-[TortoiseGit](https://tortoisegit.org/download/)\(optional)
-
-<a href="https://github.com/jianwu13/PCTResearch/wiki/Git-for-Windows-Installation">Git for Windows Installation</a>
-
-
-<a href="https://github.com/jianwu13/PCTResearch/wiki/TortoiseGit-Installation">TortoiseGit Installation</a>
+<table>
+    <thead>
+        <tr>
+            <th>Official site</th>
+            <th>Installation Guide</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><a href="https://gitforwindows.org/">Git for Windows</a></td>
+            <td><a href="https://github.com/jianwu13/PCTResearch/wiki/Git-for-Windows-Installation"><tt>Git for Windows Installation</tt></a></td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td><a href="https://tortoisegit.org/download/">TortoiseGit</a>(optional)</td>
+            <td><a href="https://github.com/jianwu13/PCTResearch/wiki/TortoiseGit-Installation"><tt>TortoiseGit Installation</tt></a></td>
+        </tr>
+    </tbody>
+</table>
 
 <a name='python3.10.6'/>
 
