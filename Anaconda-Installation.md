@@ -7,27 +7,27 @@
 
     ![anaconda_install_01](images/anaconda01.png)
 
-    Click <tt>Next</tt>.
+    Execute Installer. Click <tt>Next</tt>.
 
     ![anaconda_install_02](images/anaconda02.png)
 
-1. Click [ <tt>I Afgee</tt> ]
+1. Click [ <tt>I Agree</tt> ]
 
     ![anaconda_install_03](images/anaconda03.png)
 
-1. Click [ <tt>I Afgee</tt> ]
+1. Select [ <tt>Just me(recommended)</tt> ]Click [ <tt>Next</tt> ]
 
     ![anaconda_install_04](images/anaconda04.png)
 
-1. Click [ <tt>I Afgee</tt> ]
+1. Click [ <tt>Next</tt> ]
 
     ![anaconda_install_05](images/anaconda05.png)
 
-1. Click [ <tt>I Afgee</tt> ]
+1. Select [ <tt>Create start menu shortcuts(supported packeges only).</tt> ] and [ <tt>Register Anaconda3 as my default Python 3.11</tt> ]. Click [ <tt>I Afgee</tt> ]
 
     ![anaconda_install_06](images/anaconda06.png)
 
-1. Click [ <tt>I Afgee</tt> ]
+1. Click [ <tt>Next</tt> ]
 
     ![anaconda_install_07](images/anaconda07.png)
 
