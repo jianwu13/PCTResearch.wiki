@@ -11,8 +11,8 @@
     ![python_install_02](images/python02.png)
 
 1. Run Executable Installer. select [ <tt>Install launcher for all users(recommended)</tt> ] and [ <tt>Add Python 3.10 to PATH</tt> ] .Click [ <tt>Install Now</tt> ]
-> [!IMPORTANT] Select [ <tt>Add Python 3.10 to PATH</tt> ]
-> This will make it easier to run the various Python Scripts.
+    > [!IMPORTANT] Select [ <tt>Add Python 3.10 to PATH</tt> ]
+    > This will make it easier to run the various Python Scripts.
 
     ![python_install_03](images/python03.png)
 
