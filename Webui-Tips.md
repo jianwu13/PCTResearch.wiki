@@ -103,8 +103,6 @@ call webui.bat
 
 #### Deffernce between ControlNet and ControlNet 1.1
 
-    1. <a href="#controlnet.difference"><tt>Difference between ControlNet and ControlNet 1.1</tt></a>
-
 ControlNet can install from [webui]->[extensions]->[install form URL]
 
 https://github.com/Mikubill/sd-webui-controlnet.git
