@@ -1,6 +1,6 @@
 ## TortoiseGit Installation
 
-1. Download installer from <a href="https://tortoisegit.org/download/">gitforwindows.org</a>, and Language Packs if you need.
+1. Download installer from <a href="https://tortoisegit.org/download/">tortoisegit.org</a>, and Language Packs if you need.
 
 1. Click <tt>Next</tt>.
 
